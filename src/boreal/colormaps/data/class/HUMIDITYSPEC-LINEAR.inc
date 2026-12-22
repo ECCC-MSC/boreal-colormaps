@@ -1,0 +1,53 @@
+    CLASSGROUP "HUMIDITYSPEC-LINEAR"
+    /* name_en: Specific humidity
+    name_fr: Humidité spécifique
+    unit: (kg/kg) */
+    CLASS
+      NAME "0.000000 0.003751 "
+      GROUP "HUMIDITYSPEC-LINEAR"
+      EXPRESSION ([pixel] > 0.000000 AND  [pixel] < 0.003751)
+      STYLE
+        COLORRANGE 0 0 127 0 63 254
+        DATARANGE 0.000000 0.003751
+      END
+    END
+    
+    CLASS
+      NAME "0.003751 - 0.008751"
+      GROUP "HUMIDITYSPEC-LINEAR"
+      EXPRESSION ([pixel] >= 0.003751 AND [pixel] < 0.008751)
+      STYLE
+        COLORRANGE 0 63 254 51 253 203
+        DATARANGE 0.003751 0.008751
+      END
+    END
+    
+    CLASS
+      NAME "0.008751 - 0.015"
+      GROUP "HUMIDITYSPEC-LINEAR"
+      EXPRESSION ([pixel] >= 0.008751 AND [pixel] < 0.015)
+      STYLE
+        COLORRANGE 51 253 203 255 255 0
+        DATARANGE  0.008751 0.015
+      END
+    END
+    
+    CLASS
+      NAME "0.015 - 0.02125"
+      GROUP "HUMIDITYSPEC-LINEAR"
+      EXPRESSION ([pixel] >= 0.015 AND [pixel] < 0.02125)
+      STYLE
+        COLORRANGE 255 255 0 254 50 0
+        DATARANGE 0.015 0.02125
+      END
+    END
+    
+    CLASS
+      NAME ">= 0.02125"
+      GROUP "HUMIDITYSPEC-LINEAR"
+      EXPRESSION ([pixel] >= 0.02125)
+      STYLE
+        COLORRANGE 254 50 0 127 0 0
+        DATARANGE 0.02125 0.10000
+      END
+    END

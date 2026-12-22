@@ -1,0 +1,116 @@
+include:
+  - component: $CI_SERVER_FQDN/CMDS/ci-components/conda-publish@v1.0.2
+    inputs:
+      package_name: boreal-colormaps
+      noarch: true
+
+variables:
+  ORD_SOUMET_CPUS: "4"
+  ORD_SOUMET_M: "8G"
+  ORD_SOUMET_TMPFS: "3999"
+  CMC_COLORMAPS_PUBLISH_GROUP: ""
+  CMC_COLORMAPS_TEST_ENV: "boreal-colormaps-test-${CI_JOB_ID}"
+  CMC_COLORMAPS_PYTHON_VERSIONS: "3.12"
+  CONDA_OVERRIDE_ARCHSPEC: "x86_64"
+  CONDA_OVERRIDE_CUDA: ""
+  PIXI_HOME: "${CI_PROJECT_DIR}/.pixi-home"
+  XDG_CACHE_HOME: "${CI_PROJECT_DIR}/.cache"
+
+# CalVer tags only: v2026.11.0 (not SemVer v0.1.0).
+stages:
+  - conda_build
+  - conda_test
+  - conda_publish
+  - conda_verify
+  - ssm_deploy
+
+.rules_conda_jobs:
+  rules:
+    - if: '$CI_COMMIT_TAG =~ /^v20\d{2}\.\d+\.\d+$/'
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_PIPELINE_SOURCE == "push"'
+    - if: '$CI_PIPELINE_SOURCE == "web"'
+    - if: '$CI_PIPELINE_SOURCE == "api"'
+    - if: '$CI_PIPELINE_SOURCE == "pipeline"'
+
+.setup_pixi_u3:
+  before_script:
+    - export http_proxy="${http_proxy:-${HTTP_PROXY:-}}"
+    - export https_proxy="${https_proxy:-${HTTPS_PROXY:-}}"
+    - export HTTP_PROXY="${HTTP_PROXY:-${http_proxy:-}}"
+    - export HTTPS_PROXY="${HTTPS_PROXY:-${https_proxy:-}}"
+    - export PIXI_HOME="${CI_PROJECT_DIR}/.pixi-home"
+    - export XDG_CACHE_HOME="${CI_PROJECT_DIR}/.cache"
+    - . ./scripts/site_env.sh
+    - . r.load.dot "${PIXI_SSM:?set PIXI_SSM or pixi_ssm in site.local.yaml}"
+    - cd "${CI_PROJECT_DIR}"
+    - pixi install -e packaging
+
+conda-build:
+  extends: .rules_conda_jobs
+  stage: conda_build
+  variables:
+    GIT_DEPTH: "0"
+  before_script:
+    - . "${CMC_ORDENV_PROFILE:?set CMC_ORDENV_PROFILE}"
+    - !reference [.setup_pixi_u3, before_script]
+    - git fetch --tags --unshallow 2>/dev/null || git fetch --tags origin 2>/dev/null || true
+  script:
+    - make conda-build
+  artifacts:
+    paths:
+      - build/channel/
+    expire_in: 1 week
+
+conda-test:
+  extends: .rules_conda_jobs
+  stage: conda_test
+  needs:
+    - job: conda-build
+      artifacts: true
+  before_script:
+    - . "${CMC_ORDENV_PROFILE:?set CMC_ORDENV_PROFILE}"
+    - !reference [.setup_pixi_u3, before_script]
+  script:
+    - make conda-test
+  artifacts:
+    when: on_failure
+    paths:
+      - build/channel/
+    expire_in: 3 days
+
+# Publishing jobs (conda-publish-internal, conda-publish-fortiers, conda-publish-dev)
+# are provided by CMDS/ci-components/conda-publish@v1.0.2.
+
+# After publish: install from the internal conda channel and run lean suite (consumer gate).
+conda-test-publish:
+  stage: conda_verify
+  needs:
+    - job: conda-publish-internal
+      optional: true
+  rules:
+    - if: '$CI_COMMIT_TAG =~ /^v20\d{2}\.\d+\.\d+$/'
+      when: on_success
+    - when: manual
+      allow_failure: true
+  before_script:
+    - . "${CMC_ORDENV_PROFILE:?set CMC_ORDENV_PROFILE}"
+    - !reference [.setup_pixi_u3, before_script]
+  script:
+    - 'echo "Consumer gate: install boreal.colormaps from ${CMC_COLORMAPS_PUBLISH_DIR}"'
+    - make test-publish
+
+ssm-deploy-release:
+  stage: ssm_deploy
+  rules:
+    - if: '$CI_COMMIT_TAG =~ /^v20\d{2}\.\d+\.\d+$/'
+  variables:
+    GIT_DEPTH: "0"
+    SSM_DEPLOY_CI: "1"
+  before_script:
+    - . "${CMC_ORDENV_PROFILE:?set CMC_ORDENV_PROFILE}"
+    - !reference [.setup_pixi_u3, before_script]
+    - git fetch --tags --unshallow 2>/dev/null || git fetch --tags origin 2>/dev/null || true
+  script:
+    - bash scripts/conda/assert_release_version.sh
+    - make ssm-deploy

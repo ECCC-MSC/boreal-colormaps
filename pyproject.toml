@@ -1,0 +1,139 @@
+[build-system]
+requires = ["hatchling", "hatch-vcs"]
+build-backend = "hatchling.build"
+
+[project]
+name = "boreal-colormaps"
+dynamic = ["version"]
+description = "Boreal colormaps: CMC / GeoMet fill palettes for matplotlib and holoviews"
+authors = [{ name = "Environment and Climate Change Canada" }]
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+dependencies = []
+
+[project.optional-dependencies]
+mpl = ["matplotlib>=3.8"]
+hv = ["matplotlib>=3.8", "holoviews", "bokeh"]
+
+[project.urls]
+Homepage = "https://github.com/ECCC-MSC/boreal-colormaps"
+"Bug Tracker" = "https://github.com/ECCC-MSC/boreal-colormaps/issues"
+
+[project.entry-points."matplotlib.colormaps"]
+boreal = "boreal.colormaps.mpl:matplotlib_colormaps"
+cmc = "boreal.colormaps.mpl:matplotlib_colormaps"
+
+[tool.hatch.version]
+source = "vcs"
+scheme = "calver"
+pattern = "v{year}.{month}.{build}"
+raw-options = { root = "." }
+fallback-version = "2026.11.0"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/boreal", "src/cmc_colormaps"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "src/boreal",
+  "src/cmc_colormaps",
+  "boreal-colormaps-logo.png",
+  "scripts",
+  "ssm",
+  "conda-recipe",
+  "tests",
+  "README.md",
+  "PACKAGING.md",
+  "docs",
+  "LICENSE",
+  "pyproject.toml",
+  "Makefile",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.pixi.workspace]
+channels = [
+  "fortiers",
+  "conda-forge",
+]
+platforms = ["linux-64"]
+channel-priority = "disabled"
+
+[tool.pixi.dependencies]
+python = ">=3.11,<3.14"
+
+[tool.pixi.feature.local.pypi-dependencies]
+boreal-colormaps = { path = ".", editable = true }
+
+[tool.pixi.feature.dev.dependencies]
+pytest = ">=8.0"
+matplotlib = ">=3.8"
+bokeh = "*"
+holoviews = "*"
+
+[tool.pixi.feature.dev.pypi-dependencies]
+ruff = ">=0.16.2,<0.17"
+
+[tool.pixi.feature.packaging.dependencies]
+hatch = "*"
+hatchling = "*"
+hatch-vcs = "*"
+jinja2 = "*"
+rattler-build = "*"
+pyyaml = "*"
+tomli = ">=2.0.1"
+
+[tool.pixi.environments]
+default = { features = ["local"], solve-group = "default" }
+packaging = { features = ["local", "packaging"], solve-group = "default" }
+
+[tool.pixi.environments.dev]
+features = ["local", "dev"]
+solve-group = "default"
+
+[tool.pixi.feature.dev.tasks]
+lint = "ruff check src/boreal src/cmc_colormaps tests scripts"
+lint-fix = "ruff check src/boreal src/cmc_colormaps tests scripts --fix"
+lint-format = "ruff format --check src/boreal src/cmc_colormaps tests scripts"
+test = "pytest -q"
+compile-catalog = "python scripts/compile_catalog.py"
+gallery = "python scripts/render_gallery.py"
+docs = "python scripts/render_docs.py"
+
+[tool.pixi.feature.packaging.tasks]
+generate-recipe = "python scripts/generate_recipe.py"
+compile-catalog = "python scripts/compile_catalog.py"
+conda-build = "bash scripts/conda/build.sh"
+conda-test = "bash scripts/conda/test_package.sh"
+test-publish = "bash scripts/conda/test_publish.sh"
+publish = "bash scripts/conda/publish.sh"
+publish-ssh = "bash scripts/conda/publish_ssh.sh"
+index-channel = "bash scripts/conda/index_channel.sh"
+reindex-channel = "bash scripts/conda/reindex_channel.sh"
+ssm-package = "python ssm/make_ssm_package.py"
+ssm-deploy = "python ssm/deploy_ssm_package.py"
+
+[tool.boreal-colormaps]
+conda_output = "build/channel"
+publish_dir = ""
+publish_group = ""
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["E402", "F401", "F841"]
+"**/__init__.py" = ["F401"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

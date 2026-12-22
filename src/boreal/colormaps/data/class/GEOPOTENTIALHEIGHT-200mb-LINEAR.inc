@@ -1,0 +1,223 @@
+    CLASSGROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+    /* name_en: Geopotential height
+    name_fr: Hauteur géopotentielle
+    unit: (gpm) */
+    CLASS
+      NAME "< 11000"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION ([pixel] < 11000.0)
+      STYLE
+        COLORRANGE 0 0 20 0 0 121
+        DATARANGE 9500.0 11000.0
+      END
+    END
+    
+    CLASS
+      NAME "11000 - 11075"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11000.0 <= [pixel]  AND [pixel] < 11075.0)
+      STYLE
+        COLORRANGE   0 0 121 0 0 171
+        DATARANGE  11000.0 11075.0
+      END
+    END
+    
+    CLASS
+      NAME "11075 - 11150"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11075.0 <= [pixel]  AND [pixel] < 11150.0)
+      STYLE
+        COLORRANGE   0 0 171  0 0 216
+        DATARANGE  11075.0 11150.0
+      END
+    END
+    
+    CLASS
+      NAME "11150 - 11225"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11150.0 <= [pixel]  AND [pixel] < 11225.0)
+      STYLE
+        COLORRANGE   0 0 216 0 9 254
+        DATARANGE  11150.0 11225.0
+      END
+    END
+    
+    CLASS
+      NAME "11225 - 11300"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11225.0 <= [pixel]  AND [pixel] < 11300.0)
+      STYLE
+        COLORRANGE   0 9 254 0 76 254
+        DATARANGE  11225.0 11300.0
+      END
+    END
+    
+    CLASS
+      NAME "11300 - 11375"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11300.0 <= [pixel]  AND [pixel] < 11375.0)
+      STYLE
+        COLORRANGE   0 76 254  0 143 254
+        DATARANGE  11300.0 11375.0
+      END
+    END
+    
+    CLASS
+      NAME "11375 - 11450"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11375.0 <= [pixel]  AND [pixel] < 11450.0)
+      STYLE
+        COLORRANGE   0 143 254 0 209 254
+        DATARANGE  11375.0 11450.0
+      END
+    END
+    
+    CLASS
+      NAME "11450 - 11525"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11450.0 <= [pixel]  AND [pixel] < 11525.0)
+      STYLE
+        COLORRANGE   0 209 254 18 253 236
+        DATARANGE  11450.0 11525.0
+      END
+    END
+    
+    CLASS
+      NAME "11525 - 11600"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11525.0 <= [pixel]  AND [pixel] < 11600.0)
+      STYLE
+        COLORRANGE   18 253 236 72 253 182
+        DATARANGE  11525.0 11600.0
+      END
+    END
+    
+    CLASS
+      NAME "11600 - 11675"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11600.0 <= [pixel]  AND [pixel] < 11675.0)
+      STYLE
+        COLORRANGE   72 253 182 126 253 128
+        DATARANGE  11600.0 11675.0
+      END
+    END
+    
+    CLASS
+      NAME "11675 - 11750"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11675.0 <= [pixel]  AND [pixel] < 11750.0)
+      STYLE
+        COLORRANGE   126 253 128 179 254 75
+        DATARANGE  11675.0 11750.0
+      END
+    END
+    
+    CLASS
+      NAME "11750 - 11825"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11750.0 <= [pixel]  AND [pixel] < 11825.0)
+      STYLE
+        COLORRANGE   179 254 75 233 254 21
+        DATARANGE  11750.0 11825.0
+      END
+    END
+    
+    CLASS
+      NAME "11825 - 11900"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11825.0 <= [pixel]  AND [pixel] < 11900.0)
+      STYLE
+        COLORRANGE   233 254 21 254 222 0
+        DATARANGE  11825.0 11900.0
+      END
+    END
+    
+    CLASS
+      NAME "11900 - 11975"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11900.0 <= [pixel]  AND [pixel] < 11975.0)
+      STYLE
+        COLORRANGE   254 222 0 254 169 0
+        DATARANGE  11900.0 11975.0
+      END
+    END
+    
+    CLASS
+      NAME "11975 - 12050"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (11975.0 <= [pixel]  AND [pixel] < 12050.0)
+      STYLE
+        COLORRANGE   254 169 0 254 115 0
+        DATARANGE  11975.0 12050.0
+      END
+    END
+    
+    CLASS
+      NAME "12050 - 12125"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (12050.0 <= [pixel]  AND [pixel] < 12125.0)
+      STYLE
+        COLORRANGE   254 115 0 254 61 0
+        DATARANGE  12050.0 12125.0
+      END
+    END
+    
+    CLASS
+      NAME "12125 - 12200"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (12125.0 <= [pixel]  AND [pixel] < 12200.0)
+      STYLE
+        COLORRANGE   254 61 0 254 8 0
+        DATARANGE  12125.0 12200.0
+      END
+    END
+    
+    CLASS
+      NAME "12200 - 12275"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (12200.0 <= [pixel]  AND [pixel] < 12275.0)
+      STYLE
+        COLORRANGE   254 8 0 216 0 0
+        DATARANGE  12200.0 12275.0
+      END
+    END
+    
+    CLASS
+      NAME "12275 - 12350"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (12275.0 <= [pixel]  AND [pixel] < 12350.0)
+      STYLE
+        COLORRANGE   216 0 0  171 0 0
+        DATARANGE  12275.0 12350.0
+      END
+    END
+    
+    CLASS
+      NAME "12350 - 12425"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (12350.0 <= [pixel]  AND [pixel] < 12425.0)
+      STYLE
+        COLORRANGE   171 0 0 127 0 0
+        DATARANGE  12350.0 12425.0
+      END
+    END
+    
+    CLASS
+      NAME "12425 - 12500"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (12425.0 <= [pixel]  AND [pixel] < 12500.0)
+      STYLE
+        COLORRANGE   127 0 0 61 0 0
+        DATARANGE  12425.0 12500.0
+      END
+    END
+    
+    CLASS
+      NAME ">= 12500"
+      GROUP "GEOPOTENTIALHEIGHT-200mb-LINEAR"
+      EXPRESSION (12500.0 <= [pixel])
+      STYLE
+        COLORRANGE 61 0 0 20 0 0
+        DATARANGE 12500.0 14000.0
+      END
+    END

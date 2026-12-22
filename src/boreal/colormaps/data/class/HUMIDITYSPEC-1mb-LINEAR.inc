@@ -1,0 +1,113 @@
+    CLASSGROUP "HUMIDITYSPEC_1mb-LINEAR"
+    /* name_en: Specific humidity
+    name_fr: Humidité spécifique
+    unit: (kg/kg) */
+    CLASS
+      NAME "0.0000000 - 0.0000034"
+      GROUP "HUMIDITYSPEC_1mb-LINEAR"
+      EXPRESSION ([pixel] > 0.0000000 AND [pixel] < 0.0000034)
+      STYLE
+        COLORRANGE 0 0 127 0 63 254
+        DATARANGE 0.0000000 0.0000034
+      END
+    END
+    
+    CLASS
+      NAME "0.0000034 - 0.0000036"
+      GROUP "HUMIDITYSPEC_1mb-LINEAR"
+      EXPRESSION ([pixel] >= 0.0000034 AND [pixel] < 0.0000036)
+      STYLE
+        COLORRANGE 0 63 254 51 253 203
+        DATARANGE 0.0000034 0.0000036
+      END
+    END
+    
+    CLASS
+      NAME "0.0000036 - 0.0000038"
+      GROUP "HUMIDITYSPEC_1mb-LINEAR"
+      EXPRESSION ([pixel] >= 0.0000036 AND [pixel] < 0.0000038)
+      STYLE
+        COLORRANGE 51 253 203 102 253 150
+        DATARANGE  0.0000036 0.0000038
+      END
+    END
+    
+    CLASS
+      NAME "0.0000038 - 0.000004"
+      GROUP "HUMIDITYSPEC_1mb-LINEAR"
+      EXPRESSION ([pixel] >= 0.0000038 AND [pixel] < 0.000004)
+      STYLE
+        COLORRANGE 102 253 150 153 254 101
+        DATARANGE 0.0000038 0.000004
+      END
+    END
+    
+    CLASS
+      NAME "0.000004 - 0.0000042"
+      GROUP "HUMIDITYSPEC_1mb-LINEAR"
+      EXPRESSION ([pixel] >= 0.000004 AND [pixel] < 0.0000042)
+      STYLE
+        COLORRANGE 153 254 101 204 254 50
+        DATARANGE 0.000004 0.0000042
+      END
+    END
+    
+    CLASS
+      NAME "0.0000042 - 0.0000044"
+      GROUP "HUMIDITYSPEC_1mb-LINEAR"
+      EXPRESSION ([pixel] >= 0.0000042 AND [pixel] < 0.0000044)
+      STYLE
+        COLORRANGE 204 254 50 255 255 0
+        DATARANGE 0.0000042 0.0000044
+      END
+    END
+    
+    CLASS
+      NAME "0.0000044 - 0.0000046"
+      GROUP "HUMIDITYSPEC_1mb-LINEAR"
+      EXPRESSION ([pixel] >= 0.0000044 AND [pixel] < 0.0000046)
+      STYLE
+        COLORRANGE 255 255 0 254 140 0
+        DATARANGE 0.0000044 0.0000046
+      END
+    END
+    
+    CLASS
+      NAME "0.0000046 - 0.0000048"
+      GROUP "HUMIDITYSPEC_1mb-LINEAR"
+      EXPRESSION ([pixel] >= 0.0000046 AND [pixel] < 0.0000048)
+      STYLE
+        COLORRANGE 254 140 0 254 95 0
+        DATARANGE 0.0000046 0.0000048
+      END
+    END
+    
+    CLASS
+      NAME "0.0000048 - 0.000005"
+      GROUP "HUMIDITYSPEC_1mb-LINEAR"
+      EXPRESSION ([pixel] >= 0.0000048 AND [pixel] < 0.000005)
+      STYLE
+        COLORRANGE 254 95 0 190 50 0
+        DATARANGE 0.0000048 0.000005
+      END
+    END
+    
+    CLASS
+      NAME "0.000005 - 0.0000052"
+      GROUP "HUMIDITYSPEC_1mb-LINEAR"
+      EXPRESSION ([pixel] >= 0.000005 AND [pixel] < 0.0000052)
+      STYLE
+        COLORRANGE 190 50 0 127 0 0
+        DATARANGE 0.000005 0.0000052
+      END
+    END
+    
+    CLASS
+      NAME ">= 0.0000052"
+      GROUP "HUMIDITYSPEC_1mb-LINEAR"
+      EXPRESSION ([pixel] >= 0.0000052)
+      STYLE
+        COLORRANGE 127 0 0 0 0 0
+        DATARANGE 0.0000052 0.100000
+      END
+    END

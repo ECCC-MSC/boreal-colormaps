@@ -1,0 +1,52 @@
+    /* name_en: Ice fraction
+    name_fr: Fraction de glace
+    */
+    CLASS
+      NAME "0.00"
+      GROUP "SEA_ICECONC-CIS"
+      EXPRESSION ([pixel] <= 0.001)
+      STYLE
+        COLOR 0 0 0
+        OPACITY 0
+      END
+    END
+    CLASS
+      NAME "0.00 - 0.10"
+      GROUP "SEA_ICECONC-CIS"
+      EXPRESSION (0.001 <= [pixel] AND [pixel] < 0.10)
+      STYLE
+        COLOR 250 245 255
+      END
+    END
+    CLASS
+      NAME "0.10 - 0.35"
+      GROUP "SEA_ICECONC-CIS"
+      EXPRESSION (0.10 <= [pixel] AND [pixel] < 0.35)
+      STYLE
+        COLOR 133 243 060
+      END
+    END
+    CLASS
+      NAME "0.35 - 0.65"
+      GROUP "SEA_ICECONC-CIS"
+      EXPRESSION (0.35 <= [pixel] AND [pixel] < 0.65)
+      STYLE
+        COLOR 227 227 027
+      END
+    END
+    CLASS
+      NAME "0.65 - 0.85"
+      GROUP "SEA_ICECONC-CIS"
+      EXPRESSION (0.65 <= [pixel] AND [pixel] < 0.85)
+      STYLE
+        COLOR 000 000 255
+      END
+    END
+    CLASS
+      NAME "0.85 - 1.00"
+      GROUP "SEA_ICECONC-CIS"
+      EXPRESSION (0.85 <= [pixel] AND [pixel] <= 1.00)
+      STYLE
+        COLOR 253 000 000
+      END
+    END

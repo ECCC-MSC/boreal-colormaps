@@ -1,0 +1,1370 @@
+{
+  "BLSN.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/BLSN.rgba",
+    "also": []
+  },
+  "BlueOrange_skewed.rgba": {
+    "origin": "cmc_wms",
+    "product": "VIGILANCE",
+    "upstream": "CMDS/wms/Resources/Colormap/VIGILANCE/BlueOrange_skewed.rgba",
+    "also": []
+  },
+  "CIEL.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/CIEL.rgba",
+    "also": []
+  },
+  "CIEL_0-to-100.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/CIEL_0-to-100.rgba",
+    "also": [
+      "NCWEONG"
+    ]
+  },
+  "CMC_VORTB.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/CMC_VORTB.rgba",
+    "also": []
+  },
+  "CMC_VORTR.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/CMC_VORTR.rgba",
+    "also": []
+  },
+  "COB_Div_BrBG.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Div_BrBG.rgba",
+    "also": []
+  },
+  "COB_Div_PRGn.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Div_PRGn.rgba",
+    "also": []
+  },
+  "COB_Div_PiYG.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Div_PiYG.rgba",
+    "also": []
+  },
+  "COB_Div_PuOr.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Div_PuOr.rgba",
+    "also": []
+  },
+  "COB_Div_RdBu.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Div_RdBu.rgba",
+    "also": []
+  },
+  "COB_Div_RdGy.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Div_RdGy.rgba",
+    "also": []
+  },
+  "COB_Div_RdYlBu.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Div_RdYlBu.rgba",
+    "also": []
+  },
+  "COB_Div_RdYlGn.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Div_RdYlGn.rgba",
+    "also": []
+  },
+  "COB_Div_Spectral.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Div_Spectral.rgba",
+    "also": []
+  },
+  "COB_Qua_Paired.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Qua_Paired.rgba",
+    "also": []
+  },
+  "COB_Qua_Set3.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Qua_Set3.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_BuGn.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_BuGn.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_BuPu.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_BuPu.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_GnBu.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_GnBu.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_OrRd.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_OrRd.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_OrRd_NoWhite.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_OrRd_NoWhite.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_PuBu.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_PuBu.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_PuBuGn.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_PuBuGn.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_PuRd.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_PuRd.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_RdPu.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_RdPu.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_YlGn.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_YlGn.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_YlGnBu.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_YlGnBu.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_YlOrBr.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_YlOrBr.rgba",
+    "also": []
+  },
+  "COB_Seq_MHue_YlOrRd.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_MHue_YlOrRd.rgba",
+    "also": []
+  },
+  "COB_Seq_SHue_Blues.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_SHue_Blues.rgba",
+    "also": []
+  },
+  "COB_Seq_SHue_Greens.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_SHue_Greens.rgba",
+    "also": []
+  },
+  "COB_Seq_SHue_Greys.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_SHue_Greys.rgba",
+    "also": []
+  },
+  "COB_Seq_SHue_Oranges.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_SHue_Oranges.rgba",
+    "also": []
+  },
+  "COB_Seq_SHue_Purples.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_SHue_Purples.rgba",
+    "also": []
+  },
+  "COB_Seq_SHue_Reds.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/COB_Seq_SHue_Reds.rgba",
+    "also": []
+  },
+  "CPR.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/CPR.rgba",
+    "also": []
+  },
+  "EnsembleWinds.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/EnsembleWinds.rgba",
+    "also": []
+  },
+  "F1_Pcpn_GFS.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/F1_Pcpn_GFS.rgba",
+    "also": []
+  },
+  "FRTP.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/FRTP.rgba",
+    "also": []
+  },
+  "FST.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/FST.rgba",
+    "also": []
+  },
+  "FWK_Diff.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/FWK_Diff.rgba",
+    "also": []
+  },
+  "F_Cloud_trans.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/F_Cloud_trans.rgba",
+    "also": []
+  },
+  "F_Drybulb_Temperature.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/F_Drybulb_Temperature.rgba",
+    "also": []
+  },
+  "F_LAM_SND.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/F_LAM_SND.rgba",
+    "also": []
+  },
+  "F_LAM_cold_mask.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/F_LAM_cold_mask.rgba",
+    "also": []
+  },
+  "F_LAM_delta_temp.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/F_LAM_delta_temp.rgba",
+    "also": []
+  },
+  "F_LAM_flash_freeze.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/F_LAM_flash_freeze.rgba",
+    "also": []
+  },
+  "F_LAM_pres.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/F_LAM_pres.rgba",
+    "also": []
+  },
+  "F_LAM_rate.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/F_LAM_rate.rgba",
+    "also": []
+  },
+  "F_LAM_warm_mask.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/F_LAM_warm_mask.rgba",
+    "also": []
+  },
+  "F_LAM_wind.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/F_LAM_wind.rgba",
+    "also": []
+  },
+  "F_Pcpn_GFS.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/F_Pcpn_GFS.rgba",
+    "also": []
+  },
+  "Fog.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/Fog.rgba",
+    "also": []
+  },
+  "Fog_ens.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/Fog_ens.rgba",
+    "also": []
+  },
+  "Frzg_Thk.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/Frzg_Thk.rgba",
+    "also": []
+  },
+  "GFS_delta_wind.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/GFS_delta_wind.rgba",
+    "also": []
+  },
+  "GIOPS_Currents.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/GIOPS_Currents.rgba",
+    "also": []
+  },
+  "GIOPS_IceConc.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/GIOPS_IceConc.rgba",
+    "also": []
+  },
+  "GIOPS_IceThick.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/GIOPS_IceThick.rgba",
+    "also": []
+  },
+  "HAL_AFLB.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_AFLB.rgba",
+    "also": []
+  },
+  "HAL_AVSP.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_AVSP.rgba",
+    "also": []
+  },
+  "HAL_AVTD.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_AVTD.rgba",
+    "also": []
+  },
+  "HAL_BWD06.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_BWD06.rgba",
+    "also": []
+  },
+  "HAL_BWR.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_BWR.rgba",
+    "also": []
+  },
+  "HAL_BWR_transparent.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_BWR_transparent.rgba",
+    "also": []
+  },
+  "HAL_CALTIA.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_CALTIA.rgba",
+    "also": []
+  },
+  "HAL_CAPE.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_CAPE.rgba",
+    "also": []
+  },
+  "HAL_CAPE2.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_CAPE2.rgba",
+    "also": []
+  },
+  "HAL_CEIL.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_CEIL.rgba",
+    "also": []
+  },
+  "HAL_CIN.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_CIN.rgba",
+    "also": []
+  },
+  "HAL_CINV1.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_CINV1.rgba",
+    "also": []
+  },
+  "HAL_COM1.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_COM1.rgba",
+    "also": []
+  },
+  "HAL_COMP.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_COMP.rgba",
+    "also": []
+  },
+  "HAL_CONVECSEVERITY.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_CONVECSEVERITY.rgba",
+    "also": []
+  },
+  "HAL_CVPQ.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_CVPQ.rgba",
+    "also": []
+  },
+  "HAL_DT75.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_DT75.rgba",
+    "also": []
+  },
+  "HAL_FGSEVERE.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_FGSEVERE.rgba",
+    "also": []
+  },
+  "HAL_FP12.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_FP12.rgba",
+    "also": []
+  },
+  "HAL_FRACCUM.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_FRACCUM.rgba",
+    "also": []
+  },
+  "HAL_FRZRA.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_FRZRA.rgba",
+    "also": []
+  },
+  "HAL_FZLV.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_FZLV.rgba",
+    "also": []
+  },
+  "HAL_GREEN.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_GREEN.rgba",
+    "also": []
+  },
+  "HAL_IFOG.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_IFOG.rgba",
+    "also": []
+  },
+  "HAL_IXFG.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_IXFG.rgba",
+    "also": []
+  },
+  "HAL_LIGHTNING.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_LIGHTNING.rgba",
+    "also": []
+  },
+  "HAL_LIGHTNING1.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_LIGHTNING1.rgba",
+    "also": []
+  },
+  "HAL_MULPL.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_MULPL.rgba",
+    "also": []
+  },
+  "HAL_NSTP.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_NSTP.rgba",
+    "also": []
+  },
+  "HAL_OTH_Lightning.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/OTH_Lightning.rgba",
+    "also": []
+  },
+  "HAL_PRECIPACCUM.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_PRECIPACCUM.rgba",
+    "also": []
+  },
+  "HAL_PROB_ML.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_PROB_ML.rgba",
+    "also": []
+  },
+  "HAL_PTYP.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_PTYP.rgba",
+    "also": []
+  },
+  "HAL_REC_Col.std1.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/REC_Col.std1.rgba",
+    "also": []
+  },
+  "HAL_REDBLUE.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_REDBLUE.rgba",
+    "also": []
+  },
+  "HAL_REDPURPLEBLUE.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_REDPURPLEBLUE.rgba",
+    "also": []
+  },
+  "HAL_RNACCUM.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_RNACCUM.rgba",
+    "also": []
+  },
+  "HAL_RWB.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_RWB.rgba",
+    "also": []
+  },
+  "HAL_SD.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_SD.rgba",
+    "also": []
+  },
+  "HAL_STP.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_STP.rgba",
+    "also": []
+  },
+  "HAL_SVIS.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_SVIS.rgba",
+    "also": []
+  },
+  "HAL_SWRA.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_SWRA.rgba",
+    "also": []
+  },
+  "HAL_TEST.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_TEST.rgba",
+    "also": []
+  },
+  "HAL_URP_Reflectivity.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/URP_Reflectivity.rgba",
+    "also": []
+  },
+  "HAL_WBFZ.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_WBFZ.rgba",
+    "also": []
+  },
+  "HAL_WINDCHILL.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/HAL_WINDCHILL.rgba",
+    "also": []
+  },
+  "HMX.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/HMX.rgba",
+    "also": []
+  },
+  "H_SN.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/H_SN.rgba",
+    "also": []
+  },
+  "I_WIND_uv@sfc1@gzsfc_spi.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/I_WIND_uv@sfc1@gzsfc_spi.rgba",
+    "also": [
+      "NCWEONG"
+    ]
+  },
+  "Increment.rgba": {
+    "origin": "cmc_wms",
+    "product": "NCWEONG",
+    "upstream": "CMDS/wms/Resources/Colormap/NCWEONG/Increment.rgba",
+    "also": []
+  },
+  "LOG.rgba": {
+    "origin": "cmc_wms",
+    "product": "CAPA",
+    "upstream": "CMDS/wms/Resources/Colormap/CAPA/LOG.rgba",
+    "also": []
+  },
+  "MACLAB_DART_OTH_CaPA06.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/OTH_CaPA06.rgba",
+    "also": []
+  },
+  "MACLAB_DART_OTH_CaPA24.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/OTH_CaPA24.rgba",
+    "also": []
+  },
+  "MACLAB_DART_OTH_Radar.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/OTH_Radar.rgba",
+    "also": []
+  },
+  "MACLAB_DART_URP_Precip.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/URP_Precip.rgba",
+    "also": []
+  },
+  "MAP_WW3_PD.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/MAP_WW3_PD.rgba",
+    "also": []
+  },
+  "MAP_WW3_WH.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/MAP_WW3_WH.rgba",
+    "also": []
+  },
+  "NAT_col_PR.rgba": {
+    "origin": "cmc_wms",
+    "product": "CAPA",
+    "upstream": "CMDS/wms/Resources/Colormap/CAPA/NAT_col_PR.rgba",
+    "also": []
+  },
+  "NCWEONG_H_SN.rgba": {
+    "origin": "cmc_wms",
+    "product": "NCWEONG",
+    "upstream": "CMDS/wms/Resources/Colormap/NCWEONG/H_SN.rgba",
+    "also": []
+  },
+  "NCWEONG_PDM.rgba": {
+    "origin": "cmc_wms",
+    "product": "NCWEONG",
+    "upstream": "CMDS/wms/Resources/Colormap/NCWEONG/PDM.rgba",
+    "also": []
+  },
+  "NINJO_PRECIP.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/NINJO_PRECIP.rgba",
+    "also": []
+  },
+  "NINJO_RADAR.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/NINJO_RADAR.rgba",
+    "also": []
+  },
+  "NINJO_VIS.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/NINJO_VIS.rgba",
+    "also": []
+  },
+  "OTH_Bias.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/OTH_Bias.rgba",
+    "also": []
+  },
+  "OTH_Black2White.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/OTH_Black2White.rgba",
+    "also": [
+      "HAL",
+      "MACLAB_DART"
+    ]
+  },
+  "OTH_CaPA06.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/OTH_CaPA06.rgba",
+    "also": []
+  },
+  "OTH_CaPA24.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/OTH_CaPA24.rgba",
+    "also": []
+  },
+  "OTH_CaPALAB.rgba": {
+    "origin": "cmc_wms",
+    "product": "CAPA",
+    "upstream": "CMDS/wms/Resources/Colormap/CAPA/OTH_CaPALAB.rgba",
+    "also": []
+  },
+  "OTH_CaPALAB_RADAR.rgba": {
+    "origin": "cmc_wms",
+    "product": "CAPA",
+    "upstream": "CMDS/wms/Resources/Colormap/CAPA/OTH_CaPALAB_RADAR.rgba",
+    "also": []
+  },
+  "OTH_Clouds.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/OTH_Clouds.rgba",
+    "also": []
+  },
+  "OTH_GreenDay.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/OTH_GreenDay.rgba",
+    "also": []
+  },
+  "OTH_Lightning.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/OTH_Lightning.rgba",
+    "also": [
+      "MACLAB_DART"
+    ]
+  },
+  "OTH_PCPTYPE.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/OTH_PCPTYPE.rgba",
+    "also": []
+  },
+  "OTH_Radar.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/OTH_Radar.rgba",
+    "also": []
+  },
+  "OTH_TEMPANOM.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/OTH_TEMPANOM.rgba",
+    "also": []
+  },
+  "OTH_White2Black.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/OTH_White2Black.rgba",
+    "also": [
+      "MACLAB_DART"
+    ]
+  },
+  "PDM.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/PDM.rgba",
+    "also": []
+  },
+  "PII.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/PII.rgba",
+    "also": []
+  },
+  "PN.rgba": {
+    "origin": "cmc_wms",
+    "product": "NCWEONG",
+    "upstream": "CMDS/wms/Resources/Colormap/NCWEONG/PN.rgba",
+    "also": []
+  },
+  "POP.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/POP.rgba",
+    "also": []
+  },
+  "PRC.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/PRC.rgba",
+    "also": []
+  },
+  "PRES_DIFF_Bias.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/PRES_DIFF_Bias.rgba",
+    "also": []
+  },
+  "PR_QPF_colorbar.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/PR_QPF_colorbar.rgba",
+    "also": [
+      "NCWEONG",
+      "WNDICEFOR"
+    ]
+  },
+  "Precip_type_ir2.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/Precip_type_ir2.rgba",
+    "also": []
+  },
+  "Pres_Type.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/Pres_Type.rgba",
+    "also": []
+  },
+  "Probability2_fromTSP.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/Probability2_fromTSP.rgba",
+    "also": [
+      "NCWEONG"
+    ]
+  },
+  "Probability_0-to-100.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/Probability_0-to-100.rgba",
+    "also": [
+      "NCWEONG"
+    ]
+  },
+  "REC_B&B1.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_B&B1.rgba",
+    "also": []
+  },
+  "REC_B&B2.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_B&B2.rgba",
+    "also": []
+  },
+  "REC_Beach.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Beach.rgba",
+    "also": []
+  },
+  "REC_Col.BlackWhite.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/REC_Col.BlackWhite.rgba",
+    "also": []
+  },
+  "REC_Col.WhiteBlack.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/REC_Col.WhiteBlack.rgba",
+    "also": []
+  },
+  "REC_Col.std1.inverse.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/REC_Col.std1.inverse.rgba",
+    "also": []
+  },
+  "REC_Col.std1.reverseblues.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/REC_Col.std1.reverseblues.rgba",
+    "also": []
+  },
+  "REC_Col.std1.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Col.std1.rgba",
+    "also": [
+      "CAPA",
+      "MACLAB_DART",
+      "NCWEONG",
+      "VIGILANCE",
+      "WXELEM"
+    ]
+  },
+  "REC_Col.std2.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Col.std2.rgba",
+    "also": []
+  },
+  "REC_Default.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Default.rgba",
+    "also": []
+  },
+  "REC_Ether.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Ether.rgba",
+    "also": []
+  },
+  "REC_Gray.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Gray.rgba",
+    "also": []
+  },
+  "REC_GrayCycle.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_GrayCycle.rgba",
+    "also": []
+  },
+  "REC_Hue.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Hue.rgba",
+    "also": []
+  },
+  "REC_Nature.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Nature.rgba",
+    "also": []
+  },
+  "REC_Ocean.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Ocean.rgba",
+    "also": []
+  },
+  "REC_PBridge.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_PBridge.rgba",
+    "also": []
+  },
+  "REC_Purple.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Purple.rgba",
+    "also": []
+  },
+  "REC_R&B1.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_R&B1.rgba",
+    "also": []
+  },
+  "REC_R&B2.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_R&B2.rgba",
+    "also": []
+  },
+  "REC_Rainbow.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Rainbow.rgba",
+    "also": []
+  },
+  "REC_Rhubarb.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Rhubarb.rgba",
+    "also": []
+  },
+  "REC_Slate.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Slate.rgba",
+    "also": []
+  },
+  "REC_Smog.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Smog.rgba",
+    "also": []
+  },
+  "REC_Test4.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Test4.rgba",
+    "also": []
+  },
+  "REC_Volcano.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Volcano.rgba",
+    "also": []
+  },
+  "REC_Warp.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/REC_Warp.rgba",
+    "also": []
+  },
+  "SFC_MG_BlueGreen.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/SFC_MG_BlueGreen.rgba",
+    "also": []
+  },
+  "SFC_VG_26Types.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/SFC_VG_26Types.rgba",
+    "also": []
+  },
+  "SST_difference_summer.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/SST_difference_summer.rgba",
+    "also": []
+  },
+  "SWI.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/SWI.rgba",
+    "also": []
+  },
+  "T6.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/T6.rgba",
+    "also": []
+  },
+  "THK51.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/THK51.rgba",
+    "also": []
+  },
+  "THK71.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/THK71.rgba",
+    "also": []
+  },
+  "THK78.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/THK78.rgba",
+    "also": []
+  },
+  "THK81.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/THK81.rgba",
+    "also": []
+  },
+  "TT.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/TT.rgba",
+    "also": []
+  },
+  "TemperatureColors.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/TemperatureColors.rgba",
+    "also": [
+      "NCWEONG",
+      "WNDICEFOR"
+    ]
+  },
+  "URP_8Colors.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/URP_8Colors.rgba",
+    "also": [
+      "HAL",
+      "MACLAB_DART"
+    ]
+  },
+  "URP_Precip.rgba": {
+    "origin": "cmc_wms",
+    "product": "HAL",
+    "upstream": "CMDS/wms/Resources/Colormap/HAL/URP_Precip.rgba",
+    "also": []
+  },
+  "URP_Reflectivity.rgba": {
+    "origin": "spi",
+    "product": "",
+    "upstream": "SPI/tcl/Setup/Colormap/URP_Reflectivity.rgba",
+    "also": [
+      "MACLAB_DART"
+    ]
+  },
+  "UV.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/UV.rgba",
+    "also": []
+  },
+  "VIS1.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/VIS1.rgba",
+    "also": []
+  },
+  "VISB.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/VISB.rgba",
+    "also": []
+  },
+  "WIND_uv_spi.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/WIND_uv_spi.rgba",
+    "also": [
+      "NCWEONG"
+    ]
+  },
+  "WIND_wge_spi.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/WIND_wge_spi.rgba",
+    "also": [
+      "NCWEONG"
+    ]
+  },
+  "Zero_One_Two_Three.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/Zero_One_Two_Three.rgba",
+    "also": [
+      "NCWEONG"
+    ]
+  },
+  "Zero_or_One.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/Zero_or_One.rgba",
+    "also": [
+      "NCWEONG"
+    ]
+  },
+  "dube_amt.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/dube_amt.rgba",
+    "also": []
+  },
+  "dube_slr.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/dube_slr.rgba",
+    "also": []
+  },
+  "frzgspray.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/frzgspray.rgba",
+    "also": []
+  },
+  "frzgspray_cat.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/frzgspray_cat.rgba",
+    "also": []
+  },
+  "frzgspray_diff.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/frzgspray_diff.rgba",
+    "also": []
+  },
+  "frzgspray_ice.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/frzgspray_ice.rgba",
+    "also": []
+  },
+  "glfstlr_3_color_ISTR.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/glfstlr_3_color_ISTR.rgba",
+    "also": []
+  },
+  "glfstlr_coupled_GE.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/glfstlr_coupled_GE.rgba",
+    "also": []
+  },
+  "glfstlr_coupled_GL.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/glfstlr_coupled_GL.rgba",
+    "also": []
+  },
+  "glfstlr_coupled_PN.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/glfstlr_coupled_PN.rgba",
+    "also": []
+  },
+  "glfstlr_coupled_UV.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/glfstlr_coupled_UV.rgba",
+    "also": []
+  },
+  "ice_coverage.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/ice_coverage.rgba",
+    "also": []
+  },
+  "palette_risque.rgba": {
+    "origin": "cmc_wms",
+    "product": "VIGILANCE",
+    "upstream": "CMDS/wms/Resources/Colormap/VIGILANCE/palette_risque.rgba",
+    "also": []
+  },
+  "precip_type.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/precip_type.rgba",
+    "also": []
+  },
+  "rips_3_contours_ice_press.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/rips_3_contours_ice_press.rgba",
+    "also": []
+  },
+  "rips_black.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/rips_black.rgba",
+    "also": []
+  },
+  "rips_cvrg.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/rips_cvrg.rgba",
+    "also": []
+  },
+  "rips_cvrg2.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/rips_cvrg2.rgba",
+    "also": []
+  },
+  "rips_ice_flow.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/rips_ice_flow.rgba",
+    "also": []
+  },
+  "rips_ice_pressure.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/rips_ice_pressure.rgba",
+    "also": []
+  },
+  "rips_thkns.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/rips_thkns.rgba",
+    "also": []
+  },
+  "rips_thkns2.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/rips_thkns2.rgba",
+    "also": []
+  },
+  "surge.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/surge.rgba",
+    "also": []
+  },
+  "surge_gpobryt.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/surge_gpobryt.rgba",
+    "also": []
+  },
+  "ww3_pbgyorpg.rgba": {
+    "origin": "cmc_wms",
+    "product": "MACLAB_DART",
+    "upstream": "CMDS/wms/Resources/Colormap/MACLAB_DART/ww3_pbgyorpg.rgba",
+    "also": []
+  },
+  "wxelements_VIS1v2.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/wxelements_VIS1v2.rgba",
+    "also": [
+      "NCWEONG"
+    ]
+  }
+}

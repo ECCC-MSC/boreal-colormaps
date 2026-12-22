@@ -1,0 +1,70 @@
+CLASS
+  NAME "A — Anticyclone"
+  GROUP "HighLowPressure_White_fr"
+  EXPRESSION ('[type]'='High')
+  STYLE
+    SYMBOL 'circle'
+    SIZE 1
+    COLOR 180 180 180
+    OUTLINECOLOR 0 0 0
+    OPACITY 0
+  END
+  LABEL
+    TEXT 'A'
+    ANGLE AUTO
+    COLOR 255 255 255
+    TYPE TRUETYPE
+    FONT "arialbd"
+    SIZE 28
+    POSITION UC
+    OUTLINECOLOR 0 0 0
+    OUTLINEWIDTH 1
+  END
+  LABEL
+    FORCE GROUP
+    TEXT ('[value]')
+    TYPE TRUETYPE
+    FONT "arialbd"
+    SIZE 12
+    COLOR 255 255 255
+    POSITION LC
+    PARTIALS FALSE
+    OUTLINECOLOR 0 0 0
+    OUTLINEWIDTH 1
+  END
+END
+CLASS
+  NAME "D — Dépression"
+  GROUP "HighLowPressure_White_fr"
+  EXPRESSION ('[type]'='Low')
+  STYLE
+    SYMBOL 'circle'
+    SIZE 1
+    COLOR 180 180 180
+    OUTLINECOLOR 0 0 0
+    OPACITY 0
+  END
+  LABEL
+    TEXT 'D'
+    ANGLE AUTO
+    COLOR 255 255 255
+    TYPE TRUETYPE
+    FONT "arialbd"
+    SIZE 28
+    POSITION UC
+    OUTLINECOLOR 0 0 0
+    OUTLINEWIDTH 1
+  END
+  LABEL
+    FORCE GROUP
+    TEXT ('[value]')
+    TYPE TRUETYPE
+    FONT "arialbd"
+    SIZE 12
+    COLOR 255 255 255
+    POSITION LC
+    PARTIALS FALSE
+    OUTLINECOLOR 0 0 0
+    OUTLINEWIDTH 1
+  END
+END

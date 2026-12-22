@@ -1,0 +1,57 @@
+    CLASSGROUP "Snow-Accum_0to40cm_BlueRed_Dis"
+    /* name_en: Snow accumulation (10:1)
+    name_fr: Neige accumulée (10:1)
+    unit: (cm) */
+    CLASS
+      NAME "2 - 5"
+      GROUP "Snow-Accum_0to40cm_BlueRed_Dis"
+      EXPRESSION ([pixel] >= 2 AND [pixel] < 5)
+      STYLE
+        COLOR 0 0 255
+      END
+    END
+    
+    CLASS
+      NAME "5 - 10"
+      GROUP "Snow-Accum_0to40cm_BlueRed_Dis"
+      EXPRESSION ([pixel] >= 5 AND [pixel] < 10)
+      STYLE
+        COLOR 0 255 0
+      END
+    END
+    
+    CLASS
+      NAME "10 - 15"
+      GROUP "Snow-Accum_0to40cm_BlueRed_Dis"
+      EXPRESSION ([pixel] >= 10 AND [pixel] < 15)
+      STYLE
+        COLOR 255 255 0
+      END
+    END
+    
+    CLASS
+      NAME "15 - 20"
+      GROUP "Snow-Accum_0to40cm_BlueRed_Dis"
+      EXPRESSION ([pixel] >= 15 AND [pixel] < 20)
+      STYLE
+        COLOR 255 165 0
+      END
+    END
+    
+    CLASS
+      NAME "20 - 40"
+      GROUP "Snow-Accum_0to40cm_BlueRed_Dis"
+      EXPRESSION ([pixel] >= 20 AND [pixel] < 40)
+      STYLE
+        COLOR 255 105 180
+      END
+    END
+    
+    CLASS
+      NAME "> 40"
+      GROUP "Snow-Accum_0to40cm_BlueRed_Dis"
+      EXPRESSION ([pixel] >= 40)
+      STYLE
+        COLOR 255 0 0
+      END
+    END

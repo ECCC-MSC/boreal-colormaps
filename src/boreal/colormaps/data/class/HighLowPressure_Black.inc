@@ -1,0 +1,71 @@
+CLASSGROUP "HighLowPressure_Black"
+CLASS
+  NAME "H — High pressure"
+  GROUP "HighLowPressure_Black"
+  EXPRESSION ('[type]'='High')
+  STYLE
+    SYMBOL 'circle'
+    SIZE 1
+    COLOR 180 180 180
+    OUTLINECOLOR 0 0 0
+    OPACITY 0
+  END
+  LABEL
+    TEXT 'H'
+    ANGLE AUTO
+    COLOR 0 0 0
+    TYPE TRUETYPE
+    FONT "arialbd"
+    SIZE 28
+    POSITION UC
+    OUTLINECOLOR 255 255 255
+    OUTLINEWIDTH 1
+  END
+  LABEL
+    FORCE GROUP
+    TEXT ('[value]')
+    TYPE TRUETYPE
+    FONT "arialbd"
+    SIZE 12
+    COLOR 0 0 0
+    POSITION LC
+    PARTIALS FALSE
+    OUTLINECOLOR 255 255 255
+    OUTLINEWIDTH 1
+  END
+END
+CLASS
+  NAME "L — Low pressure"
+  GROUP "HighLowPressure_Black"
+  EXPRESSION ('[type]'='Low')
+  STYLE
+    SYMBOL 'circle'
+    SIZE 1
+    COLOR 180 180 180
+    OUTLINECOLOR 0 0 0
+    OPACITY 0
+  END
+  LABEL
+    TEXT 'L'
+    ANGLE AUTO
+    COLOR 0 0 0
+    TYPE TRUETYPE
+    FONT "arialbd"
+    SIZE 28
+    POSITION UC
+    OUTLINECOLOR 255 255 255
+    OUTLINEWIDTH 1
+  END
+  LABEL
+    FORCE GROUP
+    TEXT ('[value]')
+    TYPE TRUETYPE
+    FONT "arialbd"
+    SIZE 12
+    COLOR 0 0 0
+    POSITION LC
+    PARTIALS FALSE
+    OUTLINECOLOR 255 255 255
+    OUTLINEWIDTH 1
+  END
+END

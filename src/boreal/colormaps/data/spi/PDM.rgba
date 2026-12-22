@@ -1,0 +1,63 @@
+0 100 100 100 100 100 LINEAR 0 0
+#NONE
+01 255 255 255 000
+#RA
+02 189 232 191 255
+#DZ
+03 250 226 118 255
+#FZRA
+04 239 094 062 255
+#FZDZ
+05 250 137 036 255
+#IP
+06 234 127 212 255
+#SN
+07 167 207 239 255
+08 238 255 000 255
+
+
+#Interval="0 101 111 203 212 308 405 409 413 414"
+#Code   Type dominant
+#101    Pluie
+#111    Bruine
+#203    Pluie verglaçante
+#212    Bruine verglaçante
+#308    Grésil
+#405    Neige
+#409    Neigle roulé
+#413    Cristaux de glace
+#414    Neige en grain
+#0      Aucun
+
+# Below - colours from a precip type palette
+#Rain - green palette
+#1 001 221 000 255  (Bruine code 111)
+#2 000 153 000 255
+#3 000 119 000 255
+#4 000 068 000 255
+#5 000 034 000 255
+#Rain Snow - yellow orange
+#6 238 255 000 255
+#7 238 204 000 255
+#8 238 170 000 255
+#9 238 136 000 255
+#10 238 102 000 255
+#Freezing rain - red
+#11 255 170 170 255 Bruine verglacante
+#12 255 102 102 255 Pluie Verglacante
+#13 255 000 000 255 Gresil
+#14 204 000 000 255
+#15 119 000 000 255
+#Ice pellets - purple
+#16 255 170 255 255
+#17 255 102 255 255
+#18 255 000 255 255
+#19 204 000 204 255
+#20 119 000 119 255
+#Snow - blue
+#21 001 238 255 255 Cyrstaux glace
+#22 000 119 204 255 Neige
+#23 000 085 153 255 Neige roulee
+#24 000 034 102 255 Neige en grain
+#25 000 000 051 255
+

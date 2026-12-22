@@ -1,0 +1,65 @@
+    /* name_en: Specific humidity
+    name_fr: Humidité spécifique
+    unit: (kg/kg) */
+    CLASS
+      NAME "0.000 - 0.001 "
+      GROUP "HUMIDITYSPEC_500_800"
+      EXPRESSION ([pixel] > 0.000 AND [pixel] < 0.001)
+      STYLE
+        COLOR 0 0 127
+      END
+    END
+    
+    CLASS
+      NAME "0.001 - 0.003"
+      GROUP "HUMIDITYSPEC_500_800"
+      EXPRESSION ([pixel] >= 0.001 AND [pixel] < 0.003)
+      STYLE
+        COLOR 0 63 254
+      END
+    END
+    
+    CLASS
+      NAME "0.003 - 0.005"
+      GROUP "HUMIDITYSPEC_500_800"
+      EXPRESSION ([pixel] >= 0.003 AND [pixel] < 0.005)
+      STYLE
+        COLOR 51 253 203
+      END
+    END
+    
+    CLASS
+      NAME "0.005 - 0.007"
+      GROUP "HUMIDITYSPEC_500_800"
+      EXPRESSION ([pixel] >= 0.005 AND [pixel] < 0.007)
+      STYLE
+        COLOR 153 254 101
+      END
+    END
+    
+    CLASS
+      NAME "0.007 - 0.009"
+      GROUP "HUMIDITYSPEC_500_800"
+      EXPRESSION ([pixel] >= 0.007 AND [pixel] < 0.009)
+      STYLE
+        COLOR 255 255 0
+      END
+    END
+    
+    CLASS
+      NAME "0.009 - 0.014"
+      GROUP "HUMIDITYSPEC_500_800"
+      EXPRESSION ([pixel] >= 0.009 AND [pixel] < 0.014)
+      STYLE
+        COLOR 254 95 0
+      END
+    END
+    
+    CLASS
+      NAME ">= 0.014"
+      GROUP "HUMIDITYSPEC_500_800"
+      EXPRESSION ([pixel] >= 0.014)
+      STYLE
+        COLOR 127 0 0
+      END
+    END

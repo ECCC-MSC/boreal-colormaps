@@ -1,0 +1,121 @@
+    /* name_en: Reflectivity
+    name_fr: Réflectivité
+    unit: (dBZ) */
+    CLASS
+      NAME "7 - 23 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 7 AND [pixel] < 23)
+      STYLE
+        COLOR 153 204 255
+      END
+    END
+    
+    CLASS
+      NAME "23 - 28 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 23 AND [pixel] < 28)
+      STYLE
+        COLOR 0 172 225
+      END
+    END
+    
+    CLASS
+      NAME "28 - 33 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 28 AND [pixel] < 33)
+      STYLE
+        COLOR 0 238 68
+      END
+    END
+    
+    CLASS
+      NAME "33 - 36.5 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 33 AND [pixel] < 36.5)
+      STYLE
+        COLOR 0 182 0
+      END
+    END
+    
+    CLASS
+      NAME "36.5 - 40 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 36.5 AND [pixel] < 40)
+      STYLE
+        COLOR 0 121 0
+      END
+    END
+    
+    CLASS
+      NAME "40 - 42.5 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 40 AND [pixel] < 42.5)
+      STYLE
+        COLOR 206 225 41
+      END
+    END
+    
+    CLASS
+      NAME "42.5 - 45 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 42.5 AND [pixel] < 45)
+      STYLE
+        COLOR 255 204 0
+      END
+    END
+    
+    CLASS
+      NAME "45 - 47.5 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 45 AND [pixel] < 47.5)
+      STYLE
+        COLOR 255 143 0
+      END
+    END
+    
+    CLASS
+      NAME "47.5 - 50 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 47.5 AND [pixel] < 50)
+      STYLE
+        COLOR 255 63 0
+      END
+    END
+    
+    CLASS
+      NAME "50 - 52.5 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 50 AND [pixel] < 52.5)
+      STYLE
+        COLOR 255 1 87
+      END
+    END
+    
+    CLASS
+      NAME "52.5 - 55 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 52.5 AND [pixel] < 55)
+      STYLE
+        COLOR 186 34 187
+      END
+    END
+    
+    CLASS
+      NAME "55 - 57.5 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 55 AND [pixel] < 57.5)
+      STYLE
+        COLOR 111 9 162
+      END
+    END
+    
+    CLASS
+      NAME ">= 57.5 (dBZ)"
+      GROUP "Radar-dBZ_Dis"
+      EXPRESSION ([pixel] >= 57.5)
+      STYLE
+        COLOR 102 0 153
+      END
+    END
+    
+    

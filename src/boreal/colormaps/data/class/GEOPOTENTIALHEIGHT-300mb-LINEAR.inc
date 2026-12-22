@@ -1,0 +1,211 @@
+    CLASSGROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+    /* name_en: Geopotential height
+    name_fr: Hauteur géopotentielle
+    unit: (dam) */
+    CLASS
+      NAME "< 750 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION ([pixel] < 7500.00)
+      STYLE
+        COLORRANGE 0 0 61 0 0 127
+        DATARANGE 7400 7500.00
+      END
+    END
+    CLASS
+      NAME "750 - 760 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (7500.00 <= [pixel] AND [pixel] < 7600.00)
+      STYLE
+        COLORRANGE 0 0 127 0 0 155
+        DATARANGE 7500.00 7600.00
+      END
+    END
+    CLASS
+      NAME "760 - 770 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (7600.00 <= [pixel] AND [pixel] < 7700.00)
+      STYLE
+        COLORRANGE 0 0 155 0 0 184
+        DATARANGE 7600.00 7700.00
+      END
+    END
+    CLASS
+      NAME "770 - 780 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (7700.00 <= [pixel] AND [pixel] < 7800.00)
+      STYLE
+        COLORRANGE 0 0 184  0 0 213
+        DATARANGE 7700.00 7800.00
+      END
+    END
+    CLASS
+      NAME "780 - 790 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (7800.00 <= [pixel] AND [pixel] < 7900.00)
+      STYLE
+        COLORRANGE 0 0 213 0 9 254
+        DATARANGE 7800.00 7900.00
+      END
+    END
+    CLASS
+      NAME "790 - 800 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (7900.00 <= [pixel] AND [pixel] < 8000.00)
+      STYLE
+        COLORRANGE 0 9 254 0 76 254
+        DATARANGE 7900.00 8000.00
+      END
+    END
+    CLASS
+      NAME "800 - 810 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (8000.00 <= [pixel] AND [pixel] < 8100.00)
+      STYLE
+        COLORRANGE 0 76 254  0 143 254
+        DATARANGE 8000.00 8100.00
+      END
+    END
+    CLASS
+      NAME "810 - 820 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (8100.00 <= [pixel] AND [pixel] < 8200.00)
+      STYLE
+        COLORRANGE 0 143 254 0 209 254
+        DATARANGE 8100.00 8200.00
+      END
+    END
+    CLASS
+      NAME "820 - 830 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (8200.00 <= [pixel] AND [pixel] < 8300.00)
+      STYLE
+        COLORRANGE 0 209 254 18 253 236
+        DATARANGE 8200.00 8300.00
+      END
+    END
+    CLASS
+      NAME "830 - 840 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (8300.00 <= [pixel] AND [pixel] < 8400.00)
+      STYLE
+        COLORRANGE 18 253 236 72 253 182
+        DATARANGE 8300.00 8400.00
+      END
+    END
+    CLASS
+      NAME "840 - 850 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (8400.00 <= [pixel] AND [pixel] < 8500.00)
+      STYLE
+        COLORRANGE 72 253 182 126 253 128
+        DATARANGE 8400.00 8500.00
+      END
+    END
+    CLASS
+      NAME "850 - 860 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (8500.00 <= [pixel] AND [pixel] < 8600.00)
+      STYLE
+        COLORRANGE 126 253 128 179 254 75
+        DATARANGE 8500.00 8600.00
+      END
+    END
+    CLASS
+      NAME "860 - 870 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (8600.00 <= [pixel] AND [pixel] < 8700.00)
+      STYLE
+        COLORRANGE 179 254 75 233 254 21
+        DATARANGE 8600.00 8700.00
+      END
+    END
+    CLASS
+      NAME "870 - 880 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (8700.00 <= [pixel] AND [pixel] < 8800.00)
+      STYLE
+        COLORRANGE 233 254 21 254 222 0
+        DATARANGE 8700.00 8800.00
+      END
+    END
+    CLASS
+      NAME "880 - 890 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (8800.00 <= [pixel] AND [pixel] < 8900.00)
+      STYLE
+        COLORRANGE 254 222 0 254 169 0
+        DATARANGE 8800.00 8900.00
+      END
+    END
+    CLASS
+      NAME "890 - 900 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (8900.00 <= [pixel] AND [pixel] < 9000.00)
+      STYLE
+        COLORRANGE 254 169 0 254 115 0
+        DATARANGE 8900.00 9000.00
+      END
+    END
+    CLASS
+      NAME "900 - 910 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (9000.00 <= [pixel] AND [pixel] < 9100.00)
+      STYLE
+        COLORRANGE 254 115 0 254 61 0
+        DATARANGE 9000.00 9100.00
+      END
+    END
+    CLASS
+      NAME "910 - 920 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (9100.00 <= [pixel] AND [pixel] < 9200.00)
+      STYLE
+        COLORRANGE 254 61 0 254 8 0
+        DATARANGE 9100.00 9200.00
+      END
+    END
+    CLASS
+      NAME "920 - 930 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (9200.00 <= [pixel] AND [pixel] < 9300.00)
+      STYLE
+        COLORRANGE 254 8 0 213 0 0
+        DATARANGE 9200.00 9300.00
+      END
+    END
+    CLASS
+      NAME "930 - 940 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (9300.00 <= [pixel] AND [pixel] < 9400.00)
+      STYLE
+        COLORRANGE 213 0 0  184 0 0
+        DATARANGE 9300.00 9400.00
+      END
+    END
+    CLASS
+      NAME "940 - 950 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (9400.00 <= [pixel] AND [pixel] < 9500.00)
+      STYLE
+        COLORRANGE 184 0 0 155 0 0
+        DATARANGE 9400.00 9500.00
+      END
+    END
+    CLASS
+      NAME "950 - 960 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION (9500.00 <= [pixel] AND [pixel] < 9600.00)
+      STYLE
+        COLORRANGE 155 0 0 127 0 0
+        DATARANGE 9500.00 9600.00
+      END
+    END
+    CLASS
+      NAME ">= 960 dam"
+      GROUP "GEOPOTENTIALHEIGHT-300mb-LINEAR"
+      EXPRESSION ([pixel] >= 9600.00)
+      STYLE
+        COLORRANGE 127 0 0 61 0 0
+        DATARANGE 9600.00 9700
+      END
+    END

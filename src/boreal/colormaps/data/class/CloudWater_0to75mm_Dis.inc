@@ -1,0 +1,156 @@
+    /* name_en: Cloud water
+    name_fr: Eau précipitable
+    unit: (mm) */
+    CLASS
+      NAME "0.0"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] < 0.1)
+      STYLE
+        COLOR 0 0 0
+        OPACITY 0
+      END
+    END
+    
+    CLASS
+      NAME "0.1 - 0.25"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 0.1 AND [pixel] < 0.25)
+      STYLE
+        COLOR 0 0 127
+      END
+    END
+    
+    CLASS
+      NAME "0.25 - 0.5"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 0.25 AND [pixel] < 0.5)
+      STYLE
+        COLOR 0 0 169
+      END
+    END
+    
+    CLASS
+      NAME "0.5 - 1"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 0.5 AND [pixel] < 1)
+      STYLE
+        COLOR 0 0 211
+      END
+    END
+    
+    CLASS
+      NAME "1 - 2.5"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 1 AND [pixel] < 2.5)
+      STYLE
+        COLOR 0 0 254
+      END
+    END
+    
+    CLASS
+      NAME "2.5 - 5"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 2.5 AND [pixel] < 5)
+      STYLE
+        COLOR 0 84 254
+      END
+    END
+    
+    CLASS
+      NAME "5 - 7.5"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 5 AND [pixel] < 7.5)
+      STYLE
+        COLOR 0 168 254
+      END
+    END
+    
+    CLASS
+      NAME "7.5 - 10"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 7.5 AND [pixel] < 10)
+      STYLE
+        COLOR 0 253 255
+      END
+    END
+    
+    CLASS
+      NAME "10 - 15"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 10 AND [pixel] < 15)
+      STYLE
+        COLOR 85 253 170
+      END
+    END
+    
+    CLASS
+      NAME "15 - 20"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 15 AND [pixel] < 20)
+      STYLE
+        COLOR 170 254 85
+      END
+    END
+    
+    CLASS
+      NAME "20 - 25"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 20 AND [pixel] < 25)
+      STYLE
+        COLOR 255 255 0
+      END
+    END
+    
+    CLASS
+      NAME "25 - 30"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 25 AND [pixel] < 30)
+      STYLE
+        COLOR 254 170 0
+      END
+    END
+    
+    CLASS
+      NAME "30 - 40"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 30 AND [pixel] < 40)
+      STYLE
+        COLOR 254 85 0
+      END
+    END
+    
+    CLASS
+      NAME "40 - 50"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 40 AND [pixel] < 50)
+      STYLE
+        COLOR 254 0 0
+      END
+    END
+    
+    CLASS
+      NAME "50 - 60"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 50 AND [pixel] < 60)
+      STYLE
+        COLOR 211 0 0
+      END
+    END
+    
+    CLASS
+      NAME "60 - 75"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 60 AND [pixel] < 75)
+      STYLE
+        COLOR 169 0 0
+      END
+    END
+    
+    CLASS
+      NAME ">= 75"
+      GROUP "CloudWater_0to75mm_Dis"
+      EXPRESSION ([pixel] >= 75)
+      STYLE
+        COLOR 127 0 0
+      END
+    END

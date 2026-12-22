@@ -1,0 +1,201 @@
+/* name_en: Dew point
+name_fr: Point de rosée
+unit: (°C) */
+
+CLASS
+  NAME "< 263.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] < 263.15)
+  STYLE
+    COLOR 0 0 80
+  END
+END
+
+CLASS
+  NAME "263.15 264.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 263.15 AND [pixel] < 264.15)
+  STYLE
+    COLOR 0 0 180
+  END
+END
+
+CLASS
+  NAME "264.15 265.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 264.15 AND [pixel] < 265.15)
+  STYLE
+    COLOR 0 50 255
+  END
+END
+
+CLASS
+  NAME "265.15 266.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 265.15 AND [pixel] < 266.15)
+  STYLE
+    COLOR 0 150 255
+  END
+END
+
+CLASS
+  NAME "266.15 267.15 "
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 266.15 AND [pixel] < 267.15)
+  STYLE
+    COLOR 0 255 255
+  END
+END
+
+CLASS
+  NAME "267.15 268.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 267.15 AND [pixel] < 268.15)
+  STYLE
+    COLOR 0 180 0
+  END
+END
+
+CLASS
+  NAME "268.15 269.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 268.15 AND [pixel] < 269.15)
+  STYLE
+    COLOR 0 220 0
+  END
+END
+
+CLASS
+  NAME "269.15 270.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 269.15 AND [pixel] < 270.15)
+  STYLE
+    COLOR 0 255 0
+  END
+END
+
+CLASS
+  NAME "270.15 271.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 270.15 AND [pixel] < 271.15)
+  STYLE
+    COLOR 150 255 0
+  END
+END
+
+CLASS
+  NAME "271.15 272.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 271.15 AND [pixel] < 272.15)
+  STYLE
+    COLOR 200 255 0
+  END
+END
+
+CLASS
+  NAME "272.15  273.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 272.15 AND [pixel] < 273.15)
+  STYLE
+    COLOR 255 255 0
+  END
+END
+
+CLASS
+  NAME "273.15 274.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 273.15 AND [pixel] < 274.15)
+  STYLE
+    COLOR 255 220 0
+  END
+END
+
+CLASS
+  NAME "274.15 275.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 274.15 AND [pixel] < 275.15)
+  STYLE
+    COLOR 255 165 0
+  END
+END
+
+CLASS
+  NAME "275.15 276.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 275.15 AND [pixel] < 276.15)
+  STYLE
+    COLOR 255 130 0
+  END
+END
+
+CLASS
+  NAME "276.15 277.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 276.15 AND [pixel] < 277.15)
+  STYLE
+    COLOR 255 100 0
+  END
+END
+
+CLASS
+  NAME "277.15 278.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 277.15 AND [pixel] < 278.15)
+  STYLE
+    COLOR 255 0 0
+  END
+END
+
+CLASS
+  NAME "278.15 279.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 278.15 AND [pixel] < 279.15)
+  STYLE
+    COLOR 200 0 0
+  END
+END
+
+CLASS
+  NAME "279.15 280.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 279.15 AND [pixel] < 280.15)
+  STYLE
+    COLOR 160 0 0
+  END
+END
+
+CLASS
+  NAME "280.15 281.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 7 AND [pixel] < 281.15)
+  STYLE
+    COLOR 255 0 200
+  END
+END
+
+CLASS
+  NAME "281.15 282.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 281.15 AND [pixel] < 282.15)
+  STYLE
+    COLOR 220 0 220
+  END
+END
+
+CLASS
+  NAME "282.15 283.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 282.15 AND [pixel] < 283.15)
+  STYLE
+    COLOR 120 0 180
+  END
+END
+
+CLASS
+  NAME ">= 283.15"
+  GROUP "DewPoint_263to283K_Dis"
+  EXPRESSION ([pixel] >= 283.15)
+  STYLE
+    COLOR 80 0 120
+  END
+END

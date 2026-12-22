@@ -1,0 +1,258 @@
+    CLASSGROUP "Temperature_-65to-15C_Contour"
+    /* name_en: Temperature
+    name_fr: Température
+    unit: (°C) */
+    LABELITEM "pixel"
+    GEOMTRANSFORM (smoothsia([shape], 8, 10))
+    CLASS
+      NAME "-65"
+      GROUP "Temperature_-65to-15C_Contour"
+      EXPRESSION ([pixel] = -65)
+      STYLE
+        COLOR 0 0 0
+        WIDTH 1
+      END
+      LABEL
+        TEXT "-65"
+        FONT "arial"
+        TYPE truetype
+        SIZE 12
+        ANGLE AUTO
+        PARTIALS FALSE
+        MINDISTANCE 50
+        COLOR 255 255 255
+        OUTLINECOLOR 0 0 0
+        OUTLINEWIDTH 2
+        BUFFER 2
+      END
+    END
+    
+    CLASS
+      NAME "-60"
+      GROUP "Temperature_-65to-15C_Contour"
+      EXPRESSION ([pixel] = -60)
+      STYLE
+        COLOR 0 0 0
+        WIDTH 1
+      END
+      LABEL
+        TEXT "-60"
+        FONT "arial"
+        TYPE truetype
+        SIZE 12
+        ANGLE AUTO
+        PARTIALS FALSE
+        MINDISTANCE 50
+        COLOR 255 255 255
+        OUTLINECOLOR 0 0 0
+        OUTLINEWIDTH 2
+        BUFFER 2
+      END
+    END
+    
+    CLASS
+      NAME "-55"
+      GROUP "Temperature_-65to-15C_Contour"
+      EXPRESSION ([pixel] = -55)
+      STYLE
+        COLOR 0 0 0
+        WIDTH 1
+      END
+      LABEL
+        TEXT "-55"
+        FONT "arial"
+        TYPE truetype
+        SIZE 12
+        ANGLE AUTO
+        PARTIALS FALSE
+        MINDISTANCE 50
+        COLOR 255 255 255
+        OUTLINECOLOR 0 0 0
+        OUTLINEWIDTH 2
+        BUFFER 2
+      END
+    END
+    
+    CLASS
+      NAME "-50"
+      GROUP "Temperature_-65to-15C_Contour"
+      EXPRESSION ([pixel] = -50)
+      STYLE
+        COLOR 0 0 0
+        WIDTH 1
+      END
+      LABEL
+        TEXT "-50"
+        FONT "arial"
+        TYPE truetype
+        SIZE 12
+        ANGLE AUTO
+        PARTIALS FALSE
+        MINDISTANCE 50
+        COLOR 255 255 255
+        OUTLINECOLOR 0 0 0
+        OUTLINEWIDTH 2
+        BUFFER 2
+      END
+    END
+    
+    CLASS
+      NAME "-45"
+      GROUP "Temperature_-65to-15C_Contour"
+      EXPRESSION ([pixel] = -45)
+      STYLE
+        COLOR 0 0 0
+        WIDTH 1
+      END
+      LABEL
+        TEXT "-45"
+        FONT "arial"
+        TYPE truetype
+        SIZE 12
+        ANGLE AUTO
+        PARTIALS FALSE
+        MINDISTANCE 50
+        COLOR 255 255 255
+        OUTLINECOLOR 0 0 0
+        OUTLINEWIDTH 2
+        BUFFER 2
+      END
+    END
+    
+    CLASS
+      NAME "-40"
+      GROUP "Temperature_-65to-15C_Contour"
+      EXPRESSION ([pixel] = -40)
+      STYLE
+        COLOR 0 0 0
+        WIDTH 1
+      END
+      LABEL
+        TEXT "-40"
+        FONT "arial"
+        TYPE truetype
+        SIZE 12
+        ANGLE AUTO
+        PARTIALS FALSE
+        MINDISTANCE 50
+        COLOR 255 255 255
+        OUTLINECOLOR 0 0 0
+        OUTLINEWIDTH 2
+        BUFFER 2
+      END
+    END
+    
+    CLASS
+      NAME "-35"
+      GROUP "Temperature_-65to-15C_Contour"
+      EXPRESSION ([pixel] = -35)
+      STYLE
+        COLOR 0 0 0
+        WIDTH 1
+      END
+      LABEL
+        TEXT "-35"
+        FONT "arial"
+        TYPE truetype
+        SIZE 12
+        ANGLE AUTO
+        PARTIALS FALSE
+        MINDISTANCE 50
+        COLOR 255 255 255
+        OUTLINECOLOR 0 0 0
+        OUTLINEWIDTH 2
+        BUFFER 2
+      END
+    END
+    
+    CLASS
+      NAME "-30"
+      GROUP "Temperature_-65to-15C_Contour"
+      EXPRESSION ([pixel] = -30)
+      STYLE
+        COLOR 0 0 0
+        WIDTH 1
+      END
+      LABEL
+        TEXT "-30"
+        FONT "arial"
+        TYPE truetype
+        SIZE 12
+        ANGLE AUTO
+        PARTIALS FALSE
+        MINDISTANCE 50
+        COLOR 255 255 255
+        OUTLINECOLOR 0 0 0
+        OUTLINEWIDTH 2
+        BUFFER 2
+      END
+    END
+    
+    CLASS
+      NAME "-25"
+      GROUP "Temperature_-65to-15C_Contour"
+      EXPRESSION ([pixel] = -25)
+      STYLE
+        COLOR 0 0 0
+        WIDTH 1
+      END
+      LABEL
+        TEXT "-25"
+        FONT "arial"
+        TYPE truetype
+        SIZE 12
+        ANGLE AUTO
+        PARTIALS FALSE
+        MINDISTANCE 50
+        COLOR 255 255 255
+        OUTLINECOLOR 0 0 0
+        OUTLINEWIDTH 2
+        BUFFER 2
+      END
+    END
+    
+    CLASS
+      NAME "-20"
+      GROUP "Temperature_-65to-15C_Contour"
+      EXPRESSION ([pixel] = -20)
+      STYLE
+        COLOR 0 0 0
+        WIDTH 1
+      END
+      LABEL
+        TEXT "-20"
+        FONT "arial"
+        TYPE truetype
+        SIZE 12
+        ANGLE AUTO
+        PARTIALS FALSE
+        MINDISTANCE 50
+        COLOR 255 255 255
+        OUTLINECOLOR 0 0 0
+        OUTLINEWIDTH 2
+        BUFFER 2
+      END
+    END
+    
+    CLASS
+      NAME "-15"
+      GROUP "Temperature_-65to-15C_Contour"
+      EXPRESSION ([pixel] = -15)
+      STYLE
+        COLOR 0 0 0
+        WIDTH 1
+      END
+      LABEL
+        TEXT "-15"
+        FONT "arial"
+        TYPE truetype
+        SIZE 12
+        ANGLE AUTO
+        PARTIALS FALSE
+        MINDISTANCE 50
+        COLOR 255 255 255
+        OUTLINECOLOR 0 0 0
+        OUTLINEWIDTH 2
+        BUFFER 2
+      END
+    END
