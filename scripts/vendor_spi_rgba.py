@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import shutil
 from collections import defaultdict
 from dataclasses import dataclass
@@ -14,8 +15,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DEST = ROOT / "src" / "boreal" / "colormaps" / "data" / "spi"
 PROVENANCE_PATH = DEST / "provenance.json"
 
-SPI_DIR = Path(".cmc-no-site-root")
-CMDS_DIR = Path(".cmc-no-site-root")
+SPI_DIR = Path(os.environ.get("SPI_COLORMAP_DIR", ""))
+CMDS_DIR = Path(os.environ.get("WMS_COLORMAP_DIR", ""))
 
 # Lower rank wins the unprefixed stem when contents differ.
 PRODUCT_RANK = {
@@ -104,9 +105,7 @@ def build_provenance(
     for cand in unique:
         name = names[cand.digest]
         group = by_hash[cand.digest]
-        also = sorted(
-            {c.product for c in group if c.product != "__spi__" and c.product != cand.product}
-        )
+        also = sorted({c.product for c in group if c.product != "__spi__" and c.product != cand.product})
         provenance[name] = {
             "origin": "spi" if cand.product == "__spi__" else "cmc_wms",
             "product": "" if cand.product == "__spi__" else cand.product,

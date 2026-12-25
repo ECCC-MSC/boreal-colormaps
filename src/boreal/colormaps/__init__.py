@@ -5,10 +5,10 @@ from __future__ import annotations
 import sys
 import types
 
-from .colormap import CmcColormap
-from .catalog import Catalog, families, family, from_inc, from_rgba, get, origin, origins, search
-from .gallery import save, save_strip, show
 from ._version import __version__
+from .catalog import Catalog, families, family, from_inc, from_rgba, get, origin, origins, search
+from .colormap import CmcColormap
+from .gallery import save, save_strip, show
 
 _cm: Catalog | None = None
 
@@ -64,8 +64,9 @@ class _Module(types.ModuleType):
 sys.modules[__name__].__class__ = _Module
 
 __all__ = [
-    "CmcColormap",
     "Catalog",
+    "CmcColormap",
+    "__version__",
     "cm",
     "families",
     "family",
@@ -78,5 +79,4 @@ __all__ = [
     "save_strip",
     "search",
     "show",
-    "__version__",
 ]

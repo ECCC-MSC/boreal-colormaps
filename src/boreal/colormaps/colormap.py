@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
+from collections.abc import Sequence
 from dataclasses import dataclass, field
-from typing import Any, Sequence
+from typing import Any
 
 
 def _rgb_to_hex(rgb: Sequence[int]) -> str:
@@ -199,8 +200,7 @@ class CmcColormap:
             from matplotlib.colors import LinearSegmentedColormap, ListedColormap
         except ImportError as exc:
             raise ImportError(
-                "matplotlib is required for .mpl; pip/pixi install matplotlib "
-                "or extra boreal-colormaps[mpl]"
+                "matplotlib is required for .mpl; pip/pixi install matplotlib or extra boreal-colormaps[mpl]"
             ) from exc
 
         if self.kind == "linear":
@@ -245,10 +245,7 @@ class CmcColormap:
             left = "…" if lo is None else f"{lo:g}"
             right = "…" if hi is None else f"{hi:g}"
             span = f"  {left} … {right}{unit}"
-        meta = (
-            f"CmcColormap({self.name!r}, family={self.family!r}, "
-            f"kind={self.kind!r}, bins={len(self.bins)})"
-        )
+        meta = f"CmcColormap({self.name!r}, family={self.family!r}, kind={self.kind!r}, bins={len(self.bins)})"
         colors = [b.rgb0 for b in self.bins]
         if self.kind == "linear":
             colors = self._sample_rgb(32)
@@ -257,8 +254,7 @@ class CmcColormap:
 
     def _repr_html_(self) -> str:
         stops = ", ".join(
-            f"{i * 100 / max(len(self.bins) - 1, 1):.1f}% {_rgb_to_hex(b.rgb0)}"
-            for i, b in enumerate(self.bins)
+            f"{i * 100 / max(len(self.bins) - 1, 1):.1f}% {_rgb_to_hex(b.rgb0)}" for i, b in enumerate(self.bins)
         )
         unit = f" {self.unit}" if self.unit else ""
         lo, hi = self.bounds
@@ -277,9 +273,7 @@ class CmcColormap:
         )
 
 
-def _interp_stops(
-    stops: list[tuple[float, tuple[int, int, int]]], t: float
-) -> tuple[int, int, int]:
+def _interp_stops(stops: list[tuple[float, tuple[int, int, int]]], t: float) -> tuple[int, int, int]:
     if t <= stops[0][0]:
         return stops[0][1]
     if t >= stops[-1][0]:

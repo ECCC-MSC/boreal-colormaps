@@ -2,6 +2,7 @@
 
 There is no absolute default. Callers skip or raise when a key is unset.
 """
+
 from __future__ import annotations
 
 import os

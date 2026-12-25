@@ -1,2 +1,0 @@
-# use CMDS Python environment (load before boreal.colormaps SSM)
-eccc/cmd/cmds/env/python/py312_2025.9.0_all

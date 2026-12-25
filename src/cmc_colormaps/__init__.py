@@ -50,8 +50,6 @@ class _AliasFinder(importlib.abc.MetaPathFinder):
 sys.meta_path.insert(0, _AliasFinder())
 
 _real = importlib.import_module(_NEW)
-globals().update(
-    {k: getattr(_real, k) for k in dir(_real) if not k.startswith("__") or k == "__version__"}
-)
+globals().update({k: getattr(_real, k) for k in dir(_real) if not k.startswith("__") or k == "__version__"})
 __all__ = list(getattr(_real, "__all__", ()))
 __version__ = getattr(_real, "__version__", None)

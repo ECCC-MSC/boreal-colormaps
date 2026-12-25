@@ -33,7 +33,7 @@ pixi install -e dev
 pixi run -e dev test
 ```
 
-Consumer install from the the internal conda channel channel:
+Consumer install from the internal conda channel:
 
 ```bash
 pixi add \

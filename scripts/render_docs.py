@@ -15,7 +15,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 sys.path.insert(0, str(SRC))
 
-from boreal.colormaps.catalog import load_catalog, origin as origin_catalog  # noqa: E402
+from boreal.colormaps.catalog import load_catalog  # noqa: E402
+from boreal.colormaps.catalog import origin as origin_catalog  # noqa: E402
 from boreal.colormaps.colormap import CmcColormap  # noqa: E402
 from boreal.colormaps.gallery import _family_groups, save, save_strip  # noqa: E402
 
@@ -24,10 +25,7 @@ ORIGIN_PAGES: tuple[dict[str, str], ...] = (
         "origin": "geomet",
         "slug": "geomet",
         "title": "GeoMet",
-        "blurb": (
-            "MSC GeoMet MapServer CLASS fill styles, vendored as "
-            "`src/boreal/colormaps/data/class/*.inc`."
-        ),
+        "blurb": ("MSC GeoMet MapServer CLASS fill styles, vendored as `src/boreal/colormaps/data/class/*.inc`."),
         "upstream": "`mapserv/class/*.inc` (MSC GeoMet)",
     },
     {
@@ -104,9 +102,7 @@ def write_index(path: Path, counts: dict[str, int]) -> None:
     ]
     for page in ORIGIN_PAGES:
         n = counts.get(page["origin"], 0)
-        lines.append(
-            f"| {page['title']} | {n} | {page['upstream']} | [{page['slug']}.md]({page['slug']}.md) |"
-        )
+        lines.append(f"| {page['title']} | {n} | {page['upstream']} | [{page['slug']}.md]({page['slug']}.md) |")
     lines.extend(
         [
             f"| **Total** | **{sum(counts.get(p['origin'], 0) for p in ORIGIN_PAGES)}** | | |",

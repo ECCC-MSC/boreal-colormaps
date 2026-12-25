@@ -1,6 +1,7 @@
 __pycache__/
 .pixi/
 .pixi-home/
+.cache/
 *.egg-info/
 dist/
 build/

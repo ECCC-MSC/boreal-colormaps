@@ -328,9 +328,7 @@ def _ilin(a: int, b: int, t: float) -> int:
     return int(a + (b - a) * t)
 
 
-def _interp_table(
-    control: dict[int, tuple[int, int, int, int, str]], interp: int
-) -> list[tuple[int, int, int, int]]:
+def _interp_table(control: dict[int, tuple[int, int, int, int, str]], interp: int) -> list[tuple[int, int, int, int]]:
     """Build the 0..NbPixels-1 LUT from control points (CMap_ControlDefine)."""
     last = max(control)
     n = last + 1
@@ -381,9 +379,7 @@ def _curve_index(i: int, n: int, cmap_type: str, invert_x: int) -> int:
     return int(curve)
 
 
-def _bins_from_controls(
-    control: dict[int, tuple[int, int, int, int, str]], *, discrete: bool
-) -> list[dict[str, Any]]:
+def _bins_from_controls(control: dict[int, tuple[int, int, int, int, str]], *, discrete: bool) -> list[dict[str, Any]]:
     indices = sorted(control)
     bins: list[dict[str, Any]] = []
     if len(indices) == 1:
@@ -418,9 +414,7 @@ def _bins_from_controls(
     return bins
 
 
-def _bins_from_lut(
-    table: list[tuple[int, int, int, int]], cmap_type: str, invert_x: int
-) -> list[dict[str, Any]]:
+def _bins_from_lut(table: list[tuple[int, int, int, int]], cmap_type: str, invert_x: int) -> list[dict[str, Any]]:
     n = len(table)
     samples: list[tuple[int, int, int, int]] = []
     for i in range(n):

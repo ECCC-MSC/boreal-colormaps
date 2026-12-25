@@ -90,9 +90,7 @@ def _load_provenance(spi_dir: Path) -> dict[str, dict]:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def _stamp_origin(
-    record: dict, *, origin: str, product: str = "", also: list[str] | None = None
-) -> dict:
+def _stamp_origin(record: dict, *, origin: str, product: str = "", also: list[str] | None = None) -> dict:
     record["origin"] = origin
     record["product"] = product
     record["also"] = list(also or [])

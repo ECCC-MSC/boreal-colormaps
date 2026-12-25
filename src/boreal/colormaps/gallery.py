@@ -2,14 +2,14 @@
 
 from __future__ import annotations
 
+from collections.abc import Sequence
 from math import ceil
 from pathlib import Path
-from typing import Any, Sequence
+from typing import Any
 
-from .catalog import Catalog
+from .catalog import Catalog, ensure_registered
 from .catalog import family as family_catalog
 from .catalog import origin as origin_catalog
-from .catalog import ensure_registered
 from .colormap import CmcColormap
 
 # Preferred family order for the full gallery; unknown families follow alphabetically.

@@ -4,12 +4,11 @@ from __future__ import annotations
 
 import json
 from collections import OrderedDict
+from collections.abc import Iterable, Iterator
+from dataclasses import replace
 from functools import lru_cache
 from importlib import resources
 from pathlib import Path
-from typing import Iterable, Iterator
-
-from dataclasses import replace
 
 from .colormap import CmcColormap
 from .family import infer_family
@@ -191,9 +190,7 @@ def families() -> list[str]:
 
 def family(name: str) -> Catalog:
     want = name.lower()
-    return Catalog(
-        (cmap.name, cmap) for cmap in load_catalog().values() if cmap.family.lower() == want
-    )
+    return Catalog((cmap.name, cmap) for cmap in load_catalog().values() if cmap.family.lower() == want)
 
 
 def origins() -> list[str]:

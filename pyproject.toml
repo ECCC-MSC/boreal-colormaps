@@ -28,7 +28,7 @@ cmc = "boreal.colormaps.mpl:matplotlib_colormaps"
 source = "vcs"
 scheme = "calver"
 pattern = "v{year}.{month}.{build}"
-raw-options = { root = "." }
+raw-options = { root = ".", git_describe_command = "git describe --dirty --tags --long --match 'v20*'" }
 fallback-version = "2026.11.0"
 
 [tool.hatch.build.targets.wheel]
@@ -40,7 +40,6 @@ include = [
   "src/cmc_colormaps",
   "boreal-colormaps-logo.png",
   "scripts",
-  "ssm",
   "conda-recipe",
   "tests",
   "README.md",
@@ -109,12 +108,8 @@ compile-catalog = "python scripts/compile_catalog.py"
 conda-build = "bash scripts/conda/build.sh"
 conda-test = "bash scripts/conda/test_package.sh"
 test-publish = "bash scripts/conda/test_publish.sh"
-publish = "bash scripts/conda/publish.sh"
-publish-ssh = "bash scripts/conda/publish_ssh.sh"
 index-channel = "bash scripts/conda/index_channel.sh"
 reindex-channel = "bash scripts/conda/reindex_channel.sh"
-ssm-package = "python ssm/make_ssm_package.py"
-ssm-deploy = "python ssm/deploy_ssm_package.py"
 
 [tool.boreal-colormaps]
 conda_output = "build/channel"
@@ -122,13 +117,25 @@ publish_dir = ""
 publish_group = ""
 
 [tool.ruff]
-target-version = "py311"
-line-length = 100
+target-version = "py312"
+line-length = 120
 src = ["src"]
 
 [tool.ruff.lint]
-select = ["E4", "E7", "E9", "F"]
-ignore = ["E501"]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+ignore = [
+  "E501",
+  "B008",
+  "SIM108",
+  "RUF002",
+  "RUF003",
+  "B905",
+  "B007",
+  "SIM102",
+  "SIM103",
+  "RUF005",
+  "RUF007",
+]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/**" = ["E402", "F401", "F841"]
