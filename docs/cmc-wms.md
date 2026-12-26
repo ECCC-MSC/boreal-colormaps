@@ -2,7 +2,7 @@
 
 Unique CMC WMS palettes from `CMDS/wms/Resources/Colormap/<product>/*.rgba` (WXELEM, HAL, MACLAB_DART, NCWEONG, CAPA, VIGILANCE, …). Hashes already present in SPI are kept on the SPI page.
 
-**158 palettes.** Overview sheet (family sections, 4 columns):
+**160 palettes.** Overview sheet (family sections, 4 columns):
 
 ![CMC WMS overview](images/cmc-wms/_overview.png)
 
@@ -15,7 +15,7 @@ Unique CMC WMS palettes from `CMDS/wms/Resources/Colormap/<product>/*.rgba` (WXE
 - [stability](#stability) (46)
 - [ocean](#ocean) (1)
 - [spi](#spi) (4)
-- [other](#other) (97)
+- [other](#other) (99)
 
 ## temperature
 
@@ -775,6 +775,13 @@ Unique CMC WMS palettes from `CMDS/wms/Resources/Colormap/<product>/*.rgba` (WXE
 
 `cmc.NINJO_VIS` · linear · `spi/NINJO_VIS.rgba` · CMC WMS `HAL`
 
+<a id="NW"></a>
+### `NW`
+
+![NW](images/cmc-wms/NW.png)
+
+`cmc.NW` · discrete · `spi/NW.rgba` · CMC WMS `WXELEM`
+
 <a id="OTH_CaPA06"></a>
 ### `OTH_CaPA06`
 
@@ -963,6 +970,13 @@ Unique CMC WMS palettes from `CMDS/wms/Resources/Colormap/<product>/*.rgba` (WXE
 ![Zero_or_One](images/cmc-wms/Zero_or_One.png)
 
 `cmc.Zero_or_One` · discrete · `spi/Zero_or_One.rgba` · CMC WMS `WXELEM` · also in CMC WMS: `NCWEONG`
+
+<a id="anomaly_3cat"></a>
+### `anomaly_3cat`
+
+![anomaly_3cat](images/cmc-wms/anomaly_3cat.png)
+
+`cmc.anomaly_3cat` · discrete · `spi/anomaly_3cat.rgba` · CMC WMS `SAISON`
 
 <a id="dube_amt"></a>
 ### `dube_amt`

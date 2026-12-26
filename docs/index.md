@@ -1,4 +1,4 @@
-# boreal.colormaps
+# CMC colormaps
 
 Fill palettes from three operational sources, as a Python package for matplotlib and holoviews. This page lists **names and sources**; the galleries below show the actual color ramps.
 
@@ -6,8 +6,8 @@ Fill palettes from three operational sources, as a Python package for matplotlib
 | --- | ---: | --- | --- |
 | GeoMet | 747 | `mapserv/class/*.inc` (MSC GeoMet) | [geomet.md](geomet.md) |
 | SPI | 63 | `SPI/tcl/Setup/Colormap/*.rgba` | [spi.md](spi.md) |
-| CMC WMS | 158 | `CMDS/wms/Resources/Colormap/<product>/*.rgba` | [cmc-wms.md](cmc-wms.md) |
-| **Total** | **968** | | |
+| CMC WMS | 160 | `CMDS/wms/Resources/Colormap/<product>/*.rgba` | [cmc-wms.md](cmc-wms.md) |
+| **Total** | **970** | | |
 
 ## Lookup
 
@@ -66,7 +66,7 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [AirTemp_233to313K](geomet.md#AirTemp_233to313K) | `AirTemp_233to313K` | GeoMet | temperature | linear | K |  | `class/AirTemp_233to313K.inc` |
 | [AirTemp_258to313K](geomet.md#AirTemp_258to313K) | `AirTemp_258to313K` | GeoMet | temperature | linear | K |  | `class/AirTemp_258to313K.inc` |
 | [AirTemp_Dis](geomet.md#AirTemp_Dis) | `AirTemp_Dis` | GeoMet | temperature | discrete | °C |  | `class/AirTemp_Dis.inc` |
-| [AirTemp_High_Dis](geomet.md#AirTemp_High_Dis) | `AirTemp_High_Dis` | GeoMet | temperature | categorical | °C | TT | `class/AirTemp_High_Dis.inc` |
+| [AirTemp_High_Dis](geomet.md#AirTemp_High_Dis) | `AirTemp_High_Dis` | GeoMet | temperature | categorical | °C |  | `class/AirTemp_High_Dis.inc` |
 | [Alertes-en-cours](geomet.md#Alertes_en_cours) | `Alertes_en_cours` | GeoMet | alerts | categorical |  |  | `class/Alertes-en-cours.inc` |
 | [BlowingSnow-Prob](geomet.md#BlowingSnow_Prob) | `BlowingSnow_Prob` | GeoMet | precip | linear | % |  | `class/BlowingSnow-Prob.inc` |
 | [BlowingSnow-Prob_50to100Pct](geomet.md#BlowingSnow_Prob_50to100Pct) | `BlowingSnow_Prob_50to100Pct` | GeoMet | precip | linear | % |  | `class/BlowingSnow-Prob_50to100Pct.inc` |
@@ -103,15 +103,15 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [DeepReservoirStorage](geomet.md#DeepReservoirStorage) | `DeepReservoirStorage` | GeoMet | other | linear | mm |  | `class/DeepReservoirStorage.inc` |
 | [Default_BlacktoWhite_Style](geomet.md#Default_BlacktoWhite_Style) | `Default_BlacktoWhite_Style` | GeoMet | other | linear |  |  | `class/Default_BlacktoWhite_Style.inc` |
 | [DewPointDepression_0to15C_Dis](geomet.md#DewPointDepression_0to15C_Dis) | `DewPointDepression_0to15C_Dis` | GeoMet | temperature | discrete | °C |  | `class/DewPointDepression_0to15C_Dis.inc` |
-| [DewPoint_-10to10C_Dis](geomet.md#DewPoint_10to10C_Dis) | `DewPoint_10to10C_Dis` | GeoMet | temperature | categorical | °C | TD | `class/DewPoint_-10to10C_Dis.inc` |
+| [DewPoint_-10to10C_Dis](geomet.md#DewPoint_10to10C_Dis) | `DewPoint_10to10C_Dis` | GeoMet | temperature | categorical | °C |  | `class/DewPoint_-10to10C_Dis.inc` |
 | [DewPoint_-20to20C_253to293K_Dis](geomet.md#DewPoint_20to20C_253to293K_Dis) | `DewPoint_20to20C_253to293K_Dis` | GeoMet | temperature | discrete | °C |  | `class/DewPoint_-20to20C_253to293K_Dis.inc` |
-| [DewPoint_-25to45C_Dis](geomet.md#DewPoint_25to45C_Dis) | `DewPoint_25to45C_Dis` | GeoMet | temperature | categorical | °C | TD | `class/DewPoint_-25to45C_Dis.inc` |
-| [DewPoint_-40to15C_Dis](geomet.md#DewPoint_40to15C_Dis) | `DewPoint_40to15C_Dis` | GeoMet | temperature | discrete | °C | TD | `class/DewPoint_-40to15C_Dis.inc` |
-| [DewPoint_-40to40C](geomet.md#DewPoint_40to40C) | `DewPoint_40to40C` | GeoMet | temperature | linear | °C | TD | `class/DewPoint_-40to40C.inc` |
-| [DewPoint_-40to40C_Dis](geomet.md#DewPoint_40to40C_Dis) | `DewPoint_40to40C_Dis` | GeoMet | temperature | discrete | °C | TD | `class/DewPoint_-40to40C_Dis.inc` |
-| [DewPoint_-50to50C_Dis](geomet.md#DewPoint_50to50C_Dis) | `DewPoint_50to50C_Dis` | GeoMet | temperature | categorical | °C | TD | `class/DewPoint_-50to50C_Dis.inc` |
-| [DewPoint_10to26C_Dis](geomet.md#DewPoint_10to26C_Dis) | `DewPoint_10to26C_Dis` | GeoMet | temperature | categorical | °C | TD | `class/DewPoint_10to26C_Dis.inc` |
-| [DewPoint_20to50C_Dis](geomet.md#DewPoint_20to50C_Dis) | `DewPoint_20to50C_Dis` | GeoMet | temperature | categorical | °C | TD | `class/DewPoint_20to50C_Dis.inc` |
+| [DewPoint_-25to45C_Dis](geomet.md#DewPoint_25to45C_Dis) | `DewPoint_25to45C_Dis` | GeoMet | temperature | categorical | °C |  | `class/DewPoint_-25to45C_Dis.inc` |
+| [DewPoint_-40to15C_Dis](geomet.md#DewPoint_40to15C_Dis) | `DewPoint_40to15C_Dis` | GeoMet | temperature | discrete | °C |  | `class/DewPoint_-40to15C_Dis.inc` |
+| [DewPoint_-40to40C](geomet.md#DewPoint_40to40C) | `DewPoint_40to40C` | GeoMet | temperature | linear | °C |  | `class/DewPoint_-40to40C.inc` |
+| [DewPoint_-40to40C_Dis](geomet.md#DewPoint_40to40C_Dis) | `DewPoint_40to40C_Dis` | GeoMet | temperature | discrete | °C |  | `class/DewPoint_-40to40C_Dis.inc` |
+| [DewPoint_-50to50C_Dis](geomet.md#DewPoint_50to50C_Dis) | `DewPoint_50to50C_Dis` | GeoMet | temperature | categorical | °C |  | `class/DewPoint_-50to50C_Dis.inc` |
+| [DewPoint_10to26C_Dis](geomet.md#DewPoint_10to26C_Dis) | `DewPoint_10to26C_Dis` | GeoMet | temperature | categorical | °C |  | `class/DewPoint_10to26C_Dis.inc` |
+| [DewPoint_20to50C_Dis](geomet.md#DewPoint_20to50C_Dis) | `DewPoint_20to50C_Dis` | GeoMet | temperature | categorical | °C |  | `class/DewPoint_20to50C_Dis.inc` |
 | [DewPoint_233to313K](geomet.md#DewPoint_233to313K) | `DewPoint_233to313K` | GeoMet | temperature | linear | K |  | `class/DewPoint_233to313K.inc` |
 | [DewPoint_263to283K_Dis](geomet.md#DewPoint_263to283K_Dis) | `DewPoint_263to283K_Dis` | GeoMet | temperature | categorical | °C |  | `class/DewPoint_263to283K_Dis.inc` |
 | [Dewpoint_Kelvins](geomet.md#Dewpoint_Kelvins) | `Dewpoint_Kelvins` | GeoMet | temperature | linear | K |  | `class/Dewpoint_Kelvins.inc` |
@@ -183,7 +183,7 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [GEOPOTENTIALHEIGHT-925mb-LINEAR](geomet.md#GEOPOTENTIALHEIGHT_925mb_LINEAR) | `GEOPOTENTIALHEIGHT_925mb_LINEAR` | GeoMet | geopotential | linear | dam |  | `class/GEOPOTENTIALHEIGHT-925mb-LINEAR.inc` |
 | [GEOPOTENTIALHEIGHT-925mb](geomet.md#GEOPOTENTIALHEIGHT_925mb) | `GEOPOTENTIALHEIGHT_925mb` | GeoMet | geopotential | discrete | dam |  | `class/GEOPOTENTIALHEIGHT-925mb.inc` |
 | [GEOPOTENTIALHEIGHT-LINEAR](geomet.md#GEOPOTENTIALHEIGHT_LINEAR) | `GEOPOTENTIALHEIGHT_LINEAR` | GeoMet | geopotential | linear | dam | GZ | `class/GEOPOTENTIALHEIGHT-LINEAR.inc` |
-| [GEOPOTENTIALHEIGHT](geomet.md#GEOPOTENTIALHEIGHT) | `GEOPOTENTIALHEIGHT` | GeoMet | geopotential | discrete | dam | GZ | `class/GEOPOTENTIALHEIGHT.inc` |
+| [GEOPOTENTIALHEIGHT](geomet.md#GEOPOTENTIALHEIGHT) | `GEOPOTENTIALHEIGHT` | GeoMet | geopotential | discrete | dam |  | `class/GEOPOTENTIALHEIGHT.inc` |
 | [GPHEIGHT](geomet.md#GPHEIGHT) | `GPHEIGHT` | GeoMet | geopotential | linear | dam |  | `class/GPHEIGHT.inc` |
 | [GUST_INTERV_MS2KTS](geomet.md#GUST_INTERV_MS2KTS) | `GUST_INTERV_MS2KTS` | GeoMet | wind | categorical | kt |  | `class/GUST_INTERV_MS2KTS.inc` |
 | [GUST_MS2KMH-LINEAR](geomet.md#GUST_MS2KMH_LINEAR) | `GUST_MS2KMH_LINEAR` | GeoMet | wind | linear | km/h |  | `class/GUST_MS2KMH-LINEAR.inc` |
@@ -253,7 +253,7 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [HUMIDITYSPEC_500_800-LINEAR](geomet.md#HUMIDITYSPEC_500_800_LINEAR) | `HUMIDITYSPEC_500_800_LINEAR` | GeoMet | humidity | linear | kg/kg |  | `class/HUMIDITYSPEC-500-800mb-LINEAR.inc` |
 | [HUMIDITYSPEC_500_800](geomet.md#HUMIDITYSPEC_500_800) | `HUMIDITYSPEC_500_800` | GeoMet | humidity | categorical | kg/kg |  | `class/HUMIDITYSPEC-500-800mb.inc` |
 | [HUMIDITYSPEC-LINEAR](geomet.md#HUMIDITYSPEC_LINEAR) | `HUMIDITYSPEC_LINEAR` | GeoMet | humidity | linear | kg/kg | HU | `class/HUMIDITYSPEC-LINEAR.inc` |
-| [HUMIDITYSPEC](geomet.md#HUMIDITYSPEC) | `HUMIDITYSPEC` | GeoMet | humidity | categorical | kg/kg | HU | `class/HUMIDITYSPEC.inc` |
+| [HUMIDITYSPEC](geomet.md#HUMIDITYSPEC) | `HUMIDITYSPEC` | GeoMet | humidity | categorical | kg/kg |  | `class/HUMIDITYSPEC.inc` |
 | [HURRICANE_LINE_BLACK_DASHED](geomet.md#HURRICANE_LINE_BLACK_DASHED) | `HURRICANE_LINE_BLACK_DASHED` | GeoMet | humidity | categorical |  |  | `class/HURRICANE_LINE_BLACK_DASHED.inc` |
 | [HURRICANE_LINE_RED](geomet.md#HURRICANE_LINE_RED) | `HURRICANE_LINE_RED` | GeoMet | humidity | categorical |  |  | `class/HURRICANE_LINE_RED.inc` |
 | [HURRICANE_RAD](geomet.md#HURRICANE_RAD) | `HURRICANE_RAD` | GeoMet | humidity | discrete |  |  | `class/HURRICANE_RAD.inc` |
@@ -391,10 +391,10 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [PRECIPSNOW-LINEAR](geomet.md#PRECIPSNOW_LINEAR) | `PRECIPSNOW_LINEAR` | GeoMet | precip | linear | mm |  | `class/PRECIPSNOW-LINEAR.inc` |
 | [PRECIPSNOW](geomet.md#PRECIPSNOW) | `PRECIPSNOW` | GeoMet | precip | categorical | mm |  | `class/PRECIPSNOW.inc` |
 | [PRESSURE](geomet.md#PRESSURE) | `PRESSURE` | GeoMet | pressure | linear | mb |  | `class/PRESSURE.inc` |
-| [PRESSURE4-LINEAR](geomet.md#PRESSURE4_LINEAR) | `PRESSURE4_LINEAR` | GeoMet | pressure | linear | mb | PN | `class/PRESSURE4-LINEAR.inc` |
-| [PRESSURE4](geomet.md#PRESSURE4) | `PRESSURE4` | GeoMet | pressure | discrete | mb | PN | `class/PRESSURE4.inc` |
-| [PRESSURESEAHIGH](geomet.md#PRESSURESEAHIGH) | `PRESSURESEAHIGH` | GeoMet | pressure | linear | mb | PN | `class/PRESSURESEAHIGH.inc` |
-| [PRESSURESEALOW](geomet.md#PRESSURESEALOW) | `PRESSURESEALOW` | GeoMet | pressure | linear | mb | PN | `class/PRESSURESEALOW.inc` |
+| [PRESSURE4-LINEAR](geomet.md#PRESSURE4_LINEAR) | `PRESSURE4_LINEAR` | GeoMet | pressure | linear | mb |  | `class/PRESSURE4-LINEAR.inc` |
+| [PRESSURE4](geomet.md#PRESSURE4) | `PRESSURE4` | GeoMet | pressure | discrete | mb |  | `class/PRESSURE4.inc` |
+| [PRESSURESEAHIGH](geomet.md#PRESSURESEAHIGH) | `PRESSURESEAHIGH` | GeoMet | pressure | linear | mb |  | `class/PRESSURESEAHIGH.inc` |
+| [PRESSURESEALOW](geomet.md#PRESSURESEALOW) | `PRESSURESEALOW` | GeoMet | pressure | linear | mb |  | `class/PRESSURESEALOW.inc` |
 | [PotentialVorticityUnit](geomet.md#PotentialVorticityUnit) | `PotentialVorticityUnit` | GeoMet | other | linear | mb |  | `class/PotentialVorticityUnit.inc` |
 | [Precip-Accum-ProbAboveThreshold_0-100Pct_Dis](geomet.md#Precip_Accum_ProbAboveThreshold_0_100Pct_Dis) | `Precip_Accum_ProbAboveThreshold_0_100Pct_Dis` | GeoMet | precip | discrete | % |  | `class/Precip-Accum-ProbAboveThreshold_0-100Pct_Dis.inc` |
 | [Precip-Accum-ProbAboveThreshold_40-100Pct_Dis](geomet.md#Precip_Accum_ProbAboveThreshold_40_100Pct_Dis) | `Precip_Accum_ProbAboveThreshold_40_100Pct_Dis` | GeoMet | precip | discrete | % |  | `class/Precip-Accum-ProbAboveThreshold_40-100Pct_Dis.inc` |
@@ -458,7 +458,7 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [PressureTendency_-0.12to0.12Pas_Dis](geomet.md#PressureTendency_0_12to0_12Pas_Dis) | `PressureTendency_0_12to0_12Pas_Dis` | GeoMet | pressure | categorical | Pa/s |  | `class/PressureTendency_-0.12to0.12Pas_Dis.inc` |
 | [PressureTendency_-12to12hPa3h_Dis](geomet.md#PressureTendency_12to12hPa3h_Dis) | `PressureTendency_12to12hPa3h_Dis` | GeoMet | pressure | categorical | hPa/3h |  | `class/PressureTendency_-12to12hPa3h_Dis.inc` |
 | [Pressure_940to1080mb](geomet.md#Pressure_940to1080mb) | `Pressure_940to1080mb` | GeoMet | pressure | linear | mb | PN | `class/Pressure_940to1080mb.inc` |
-| [Pressure_940to1080mb_Dis](geomet.md#Pressure_940to1080mb_Dis) | `Pressure_940to1080mb_Dis` | GeoMet | pressure | categorical | mb | PN | `class/Pressure_940to1080mb_Dis.inc` |
+| [Pressure_940to1080mb_Dis](geomet.md#Pressure_940to1080mb_Dis) | `Pressure_940to1080mb_Dis` | GeoMet | pressure | categorical | mb |  | `class/Pressure_940to1080mb_Dis.inc` |
 | [Prob_0to100Pct](geomet.md#Prob_0to100Pct) | `Prob_0to100Pct` | GeoMet | other | linear | % |  | `class/Prob_0to100Pct.inc` |
 | [Prob_0to100Pct_Dis](geomet.md#Prob_0to100Pct_Dis) | `Prob_0to100Pct_Dis` | GeoMet | other | discrete | % |  | `class/Prob_0to100Pct_Dis.inc` |
 | [Probability_50to100Pct](geomet.md#Probability_50to100Pct) | `Probability_50to100Pct` | GeoMet | other | linear | % |  | `class/Probability_50to100Pct.inc` |
@@ -532,11 +532,11 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [RelativeHumidity_0to1.9Pct](geomet.md#RelativeHumidity_0to1_9Pct) | `RelativeHumidity_0to1_9Pct` | GeoMet | humidity | linear | % |  | `class/RelativeHumidity_0to1.9Pct.inc` |
 | [RelativeHumidity_0to1.9Pct_Dis](geomet.md#RelativeHumidity_0to1_9Pct_Dis) | `RelativeHumidity_0to1_9Pct_Dis` | GeoMet | humidity | categorical | % |  | `class/RelativeHumidity_0to1.9Pct_Dis.inc` |
 | [RelativeHumidity_0to100Pct](geomet.md#RelativeHumidity_0to100Pct) | `RelativeHumidity_0to100Pct` | GeoMet | humidity | linear | % | HR | `class/RelativeHumidity_0to100Pct.inc` |
-| [RelativeHumidity_0to100Pct_Dis](geomet.md#RelativeHumidity_0to100Pct_Dis) | `RelativeHumidity_0to100Pct_Dis` | GeoMet | humidity | discrete | % | HR | `class/RelativeHumidity_0to100Pct_Dis.inc` |
+| [RelativeHumidity_0to100Pct_Dis](geomet.md#RelativeHumidity_0to100Pct_Dis) | `RelativeHumidity_0to100Pct_Dis` | GeoMet | humidity | discrete | % |  | `class/RelativeHumidity_0to100Pct_Dis.inc` |
 | [RelativeHumidity_0to4.75Pct](geomet.md#RelativeHumidity_0to4_75Pct) | `RelativeHumidity_0to4_75Pct` | GeoMet | humidity | linear | % |  | `class/RelativeHumidity_0to4.75Pct.inc` |
 | [RelativeHumidity_0to4.75Pct_Dis](geomet.md#RelativeHumidity_0to4_75Pct_Dis) | `RelativeHumidity_0to4_75Pct_Dis` | GeoMet | humidity | categorical | % |  | `class/RelativeHumidity_0to4.75Pct_Dis.inc` |
-| [RelativeHumidity_50to90Pct_Dis](geomet.md#RelativeHumidity_50to90Pct_Dis) | `RelativeHumidity_50to90Pct_Dis` | GeoMet | humidity | categorical | % | HR | `class/RelativeHumidity_50to90Pct_Dis.inc` |
-| [RelativeHumidity_60to95Pct_Dis](geomet.md#RelativeHumidity_60to95Pct_Dis) | `RelativeHumidity_60to95Pct_Dis` | GeoMet | humidity | categorical | % | HR | `class/RelativeHumidity_60to95Pct_Dis.inc` |
+| [RelativeHumidity_50to90Pct_Dis](geomet.md#RelativeHumidity_50to90Pct_Dis) | `RelativeHumidity_50to90Pct_Dis` | GeoMet | humidity | categorical | % |  | `class/RelativeHumidity_50to90Pct_Dis.inc` |
+| [RelativeHumidity_60to95Pct_Dis](geomet.md#RelativeHumidity_60to95Pct_Dis) | `RelativeHumidity_60to95Pct_Dis` | GeoMet | humidity | categorical | % |  | `class/RelativeHumidity_60to95Pct_Dis.inc` |
 | [RelativeVorticity_-35to50s_BlueRed](geomet.md#RelativeVorticity_35to50s_BlueRed) | `RelativeVorticity_35to50s_BlueRed` | GeoMet | other | linear | 10⁻⁵ s⁻¹ |  | `class/RelativeVorticity_-35to50s_BlueRed.inc` |
 | [RelativeVorticity_-35to50s_GreyRed](geomet.md#RelativeVorticity_35to50s_GreyRed) | `RelativeVorticity_35to50s_GreyRed` | GeoMet | other | linear | 10⁻⁵ s⁻¹ |  | `class/RelativeVorticity_-35to50s_GreyRed.inc` |
 | [RelativeVorticity_-35to50s_GreyRed_Dis](geomet.md#RelativeVorticity_35to50s_GreyRed_Dis) | `RelativeVorticity_35to50s_GreyRed_Dis` | GeoMet | other | categorical | 10⁻⁵ s⁻¹ |  | `class/RelativeVorticity_-35to50s_GreyRed_Dis.inc` |
@@ -679,17 +679,17 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [Storm_Surge-Dis](geomet.md#Storm_Surge_Dis) | `Storm_Surge_Dis` | GeoMet | other | discrete | m |  | `class/Storm_Surge-Dis.inc` |
 | [TEMPERATURE-KELVIN](geomet.md#TEMPERATURE_KELVIN) | `TEMPERATURE_KELVIN` | GeoMet | temperature | linear | K |  | `class/TEMPERATURE-KELVIN.inc` |
 | [TEMPERATURE-LINEAR](geomet.md#TEMPERATURE_LINEAR) | `TEMPERATURE_LINEAR` | GeoMet | temperature | linear | °C | TT | `class/TEMPERATURE-LINEAR.inc` |
-| [TEMPERATURE](geomet.md#TEMPERATURE) | `TEMPERATURE` | GeoMet | temperature | discrete | °C | TT | `class/TEMPERATURE.inc` |
+| [TEMPERATURE](geomet.md#TEMPERATURE) | `TEMPERATURE` | GeoMet | temperature | discrete | °C |  | `class/TEMPERATURE.inc` |
 | [TEMPERATURE_STD](geomet.md#TEMPERATURE_STD) | `TEMPERATURE_STD` | GeoMet | temperature | discrete | °C |  | `class/TEMPERATURE_STD.inc` |
 | [TEMPERATURE-LOW-LINEAR](geomet.md#TEMPERATURE_LOW_LINEAR) | `TEMPERATURE_LOW_LINEAR` | GeoMet | temperature | linear | °C |  | `class/TEMPLOW-LINEAR.inc` |
 | [TEMPERATURE-LOW](geomet.md#TEMPERATURE_LOW) | `TEMPERATURE_LOW` | GeoMet | temperature | categorical | °C |  | `class/TEMPLOW.inc` |
 | [TEMPSOIL](geomet.md#TEMPSOIL) | `TEMPSOIL` | GeoMet | temperature | linear | K |  | `class/TEMPSOIL.inc` |
 | [TEMPSUMMER-KELVIN](geomet.md#TEMPSUMMER_KELVIN) | `TEMPSUMMER_KELVIN` | GeoMet | temperature | linear | K |  | `class/TEMPSUMMER-KELVIN.inc` |
-| [TEMPSUMMER-LINEAR](geomet.md#TEMPSUMMER_LINEAR) | `TEMPSUMMER_LINEAR` | GeoMet | temperature | linear | °C | TT | `class/TEMPSUMMER-LINEAR.inc` |
-| [TEMPSUMMER](geomet.md#TEMPSUMMER) | `TEMPSUMMER` | GeoMet | temperature | discrete | °C | TT | `class/TEMPSUMMER.inc` |
+| [TEMPSUMMER-LINEAR](geomet.md#TEMPSUMMER_LINEAR) | `TEMPSUMMER_LINEAR` | GeoMet | temperature | linear | °C |  | `class/TEMPSUMMER-LINEAR.inc` |
+| [TEMPSUMMER](geomet.md#TEMPSUMMER) | `TEMPSUMMER` | GeoMet | temperature | discrete | °C |  | `class/TEMPSUMMER.inc` |
 | [TEMPWINTER-KELVIN](geomet.md#TEMPWINTER_KELVIN) | `TEMPWINTER_KELVIN` | GeoMet | temperature | linear | K |  | `class/TEMPWINTER-KELVIN.inc` |
-| [TEMPWINTER-LINEAR](geomet.md#TEMPWINTER_LINEAR) | `TEMPWINTER_LINEAR` | GeoMet | temperature | linear | °C | TT | `class/TEMPWINTER-LINEAR.inc` |
-| [TEMPWINTER](geomet.md#TEMPWINTER) | `TEMPWINTER` | GeoMet | temperature | discrete | °C | TT | `class/TEMPWINTER.inc` |
+| [TEMPWINTER-LINEAR](geomet.md#TEMPWINTER_LINEAR) | `TEMPWINTER_LINEAR` | GeoMet | temperature | linear | °C |  | `class/TEMPWINTER-LINEAR.inc` |
+| [TEMPWINTER](geomet.md#TEMPWINTER) | `TEMPWINTER` | GeoMet | temperature | discrete | °C |  | `class/TEMPWINTER.inc` |
 | [TEMP_1-LINEAR](geomet.md#TEMP_1_LINEAR) | `TEMP_1_LINEAR` | GeoMet | temperature | linear | °C |  | `class/TEMP_1-LINEAR.inc` |
 | [TEMP_1](geomet.md#TEMP_1) | `TEMP_1` | GeoMet | temperature | categorical | °C |  | `class/TEMP_1.inc` |
 | [TEMP_1015_600-LINEAR](geomet.md#TEMP_1015_600_LINEAR) | `TEMP_1015_600_LINEAR` | GeoMet | temperature | linear | °C |  | `class/TEMP_1015_600-LINEAR.inc` |
@@ -706,10 +706,10 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [TOTALX_FR](geomet.md#TOTALX_FR) | `TOTALX_FR` | GeoMet | stability | categorical |  |  | `class/TOTALX_FR.inc` |
 | [Temperature-Anomaly_Dis_En](geomet.md#Temperature_Anomaly_Dis_En) | `Temperature_Anomaly_Dis_En` | GeoMet | temperature | categorical |  |  | `class/Temperature-Anomaly_Dis_En.inc` |
 | [Temperature-Anomaly_Dis_Fr](geomet.md#Temperature_Anomaly_Dis_Fr) | `Temperature_Anomaly_Dis_Fr` | GeoMet | temperature | categorical |  |  | `class/Temperature-Anomaly_Dis_Fr.inc` |
-| [Temperature_-10to10C_Dis](geomet.md#Temperature_10to10C_Dis) | `Temperature_10to10C_Dis` | GeoMet | temperature | categorical | °C | TT | `class/Temperature_-10to10C_Dis.inc` |
+| [Temperature_-10to10C_Dis](geomet.md#Temperature_10to10C_Dis) | `Temperature_10to10C_Dis` | GeoMet | temperature | categorical | °C |  | `class/Temperature_-10to10C_Dis.inc` |
 | [Temperature_-2.5to2.5C_Dis](geomet.md#Temperature_2_5to2_5C_Dis) | `Temperature_2_5to2_5C_Dis` | GeoMet | temperature | discrete | °C |  | `class/Temperature_-2.5to2.5C_Dis.inc` |
-| [Temperature_-25to45C_Dis](geomet.md#Temperature_25to45C_Dis) | `Temperature_25to45C_Dis` | GeoMet | temperature | categorical | °C | TT | `class/Temperature_-25to45C_Dis.inc` |
-| [Temperature_-50to50C_Dis](geomet.md#Temperature_50to50C_Dis) | `Temperature_50to50C_Dis` | GeoMet | temperature | categorical | °C | TT | `class/Temperature_-50to50C_Dis.inc` |
+| [Temperature_-25to45C_Dis](geomet.md#Temperature_25to45C_Dis) | `Temperature_25to45C_Dis` | GeoMet | temperature | categorical | °C |  | `class/Temperature_-25to45C_Dis.inc` |
+| [Temperature_-50to50C_Dis](geomet.md#Temperature_50to50C_Dis) | `Temperature_50to50C_Dis` | GeoMet | temperature | categorical | °C |  | `class/Temperature_-50to50C_Dis.inc` |
 | [Thickness_1000-500mb_510to570dam_Dis](geomet.md#Thickness_1000_500mb_510to570dam_Dis) | `Thickness_1000_500mb_510to570dam_Dis` | GeoMet | geopotential | categorical | dam |  | `class/Thickness_1000-500mb_510to570dam_Dis.inc` |
 | [Thickness_1000mb-500mb-Dis](geomet.md#Thickness_1000mb_500mb_Dis) | `Thickness_1000mb_500mb_Dis` | GeoMet | geopotential | categorical | m |  | `class/Thickness_1000mb-500mb-Dis.inc` |
 | [Thickness_1000to850mb_126to135dam_Dis](geomet.md#Thickness_1000to850mb_126to135dam_Dis) | `Thickness_1000to850mb_126to135dam_Dis` | GeoMet | geopotential | categorical | dam |  | `class/Thickness_1000to850mb_126to135dam_Dis.inc` |
@@ -748,15 +748,15 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [Visibility_SmokePlume_0.5to270SM_Dis](geomet.md#Visibility_SmokePlume_0_5to270SM_Dis) | `Visibility_SmokePlume_0_5to270SM_Dis` | GeoMet | cloud | categorical | SM |  | `class/Visibility_SmokePlume_0.5to270SM_Dis.inc` |
 | [WATERCONTENTSOIL-LINEAR](geomet.md#WATERCONTENTSOIL_LINEAR) | `WATERCONTENTSOIL_LINEAR` | GeoMet | hydro | linear | m³/m³ |  | `class/WATERCONTENTSOIL-LINEAR.inc` |
 | [WATERCONTENTSOIL](geomet.md#WATERCONTENTSOIL) | `WATERCONTENTSOIL` | GeoMet | hydro | categorical | m³/m³ |  | `class/WATERCONTENTSOIL.inc` |
-| [WDIR3-LINEAR](geomet.md#WDIR3_LINEAR) | `WDIR3_LINEAR` | GeoMet | wind | linear | deg | WDIR | `class/WDIR3-LINEAR.inc` |
-| [WDIR3](geomet.md#WDIR3) | `WDIR3` | GeoMet | wind | discrete | deg | WDIR | `class/WDIR3.inc` |
+| [WDIR3-LINEAR](geomet.md#WDIR3_LINEAR) | `WDIR3_LINEAR` | GeoMet | wind | linear | deg |  | `class/WDIR3-LINEAR.inc` |
+| [WDIR3](geomet.md#WDIR3) | `WDIR3` | GeoMet | wind | discrete | deg |  | `class/WDIR3.inc` |
 | [WDIR6-LINEAR](geomet.md#WDIR6_LINEAR) | `WDIR6_LINEAR` | GeoMet | wind | linear | deg | WD, WDIR | `class/WDIR6-LINEAR.inc` |
 | [WDIR6-LINEAR_GULF](geomet.md#WDIR6_LINEAR_GULF) | `WDIR6_LINEAR_GULF` | GeoMet | wind | linear | deg |  | `class/WDIR6-LINEAR_GULF.inc` |
-| [WDIR6](geomet.md#WDIR6) | `WDIR6` | GeoMet | wind | discrete | deg | WDIR | `class/WDIR6.inc` |
+| [WDIR6](geomet.md#WDIR6) | `WDIR6` | GeoMet | wind | discrete | deg |  | `class/WDIR6.inc` |
 | [WINDSPEEDKMH-LINEAR](geomet.md#WINDSPEEDKMH_LINEAR) | `WINDSPEEDKMH_LINEAR` | GeoMet | wind | linear | km/h |  | `class/WINDSPEED-LINEAR.inc` |
 | [WINDSPEEDKMH](geomet.md#WINDSPEEDKMH) | `WINDSPEEDKMH` | GeoMet | wind | categorical | km/h |  | `class/WINDSPEED.inc` |
 | [WINDSPEEDKNOTS-LINEAR](geomet.md#WINDSPEEDKNOTS_LINEAR) | `WINDSPEEDKNOTS_LINEAR` | GeoMet | wind | linear | kt | UU, VV, WSPEED | `class/WINDSPEEDKNOTS-LINEAR.inc` |
-| [WINDSPEEDKNOTS](geomet.md#WINDSPEEDKNOTS) | `WINDSPEEDKNOTS` | GeoMet | wind | categorical | kt | WSPEED | `class/WINDSPEEDKNOTS.inc` |
+| [WINDSPEEDKNOTS](geomet.md#WINDSPEEDKNOTS) | `WINDSPEEDKNOTS` | GeoMet | wind | categorical | kt |  | `class/WINDSPEEDKNOTS.inc` |
 | [WIND_STD](geomet.md#WIND_STD) | `WIND_STD` | GeoMet | wind | discrete |  |  | `class/WIND_STD.inc` |
 | [WaterBodyID](geomet.md#WaterBodyID) | `WaterBodyID` | GeoMet | hydro | linear |  |  | `class/WaterBodyID.inc` |
 | [WindChill_Dis](geomet.md#WindChill_Dis) | `WindChill_Dis` | GeoMet | wind | categorical |  |  | `class/WindChill_Dis.inc` |
@@ -764,17 +764,17 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [WindSpeed-StdDev_0to12ms_Dis](geomet.md#WindSpeed_StdDev_0to12ms_Dis) | `WindSpeed_StdDev_0to12ms_Dis` | GeoMet | wind | discrete | m/s |  | `class/WindSpeed-StdDev_0to12ms_Dis.inc` |
 | [WindSpeed-StdDev_0to25Knots](geomet.md#WindSpeed_StdDev_0to25Knots) | `WindSpeed_StdDev_0to25Knots` | GeoMet | wind | linear | knots |  | `class/WindSpeed-StdDev_0to25Knots.inc` |
 | [WindSpeed-StdDev_0to25Knots_Dis](geomet.md#WindSpeed_StdDev_0to25Knots_Dis) | `WindSpeed_StdDev_0to25Knots_Dis` | GeoMet | wind | discrete | knots |  | `class/WindSpeed-StdDev_0to25Knots_Dis.inc` |
-| [WindSpeed_0-150Knots_Dis](geomet.md#WindSpeed_0_150Knots_Dis) | `WindSpeed_0_150Knots_Dis` | GeoMet | wind | discrete | kt | WSPEED | `class/WindSpeed_0-150Knots_Dis.inc` |
-| [WindSpeed_0to100ms](geomet.md#WindSpeed_0to100ms) | `WindSpeed_0to100ms` | GeoMet | wind | linear | m/s | WSPEED | `class/WindSpeed_0to100ms.inc` |
-| [WindSpeed_0to100ms_Dis](geomet.md#WindSpeed_0to100ms_Dis) | `WindSpeed_0to100ms_Dis` | GeoMet | wind | discrete | m/s | WSPEED | `class/WindSpeed_0to100ms_Dis.inc` |
-| [WindSpeed_0to10ms](geomet.md#WindSpeed_0to10ms) | `WindSpeed_0to10ms` | GeoMet | wind | linear | m/s | WSPEED | `class/WindSpeed_0to10ms.inc` |
-| [WindSpeed_0to10ms_Dis](geomet.md#WindSpeed_0to10ms_Dis) | `WindSpeed_0to10ms_Dis` | GeoMet | wind | discrete | m/s | WSPEED | `class/WindSpeed_0to10ms_Dis.inc` |
-| [WindSpeed_20to200Knots_Dis](geomet.md#WindSpeed_20to200Knots_Dis) | `WindSpeed_20to200Knots_Dis` | GeoMet | wind | discrete | kts | WSPEED | `class/WindSpeed_20to200Knots_Dis.inc` |
-| [WindSpeed_30-210Knots_Dis](geomet.md#WindSpeed_30_210Knots_Dis) | `WindSpeed_30_210Knots_Dis` | GeoMet | wind | discrete | kt | WSPEED | `class/WindSpeed_30-210Knots_Dis.inc` |
-| [WindSpeed_knots_0-200](geomet.md#WindSpeed_knots_0_200) | `WindSpeed_knots_0_200` | GeoMet | wind | linear | kt | WSPEED | `class/WindSpeed_knots_0-200.inc` |
-| [WindSpeed_knots_0-60](geomet.md#WindSpeed_knots_0_60) | `WindSpeed_knots_0_60` | GeoMet | wind | linear | kt | WSPEED | `class/WindSpeed_knots_0-60.inc` |
-| [WindSpeed_knots_Dis_0-200](geomet.md#WindSpeed_knots_Dis_0_200) | `WindSpeed_knots_Dis_0_200` | GeoMet | wind | categorical | kt | WSPEED | `class/WindSpeed_knots_Dis_0-200.inc` |
-| [WindSpeed_knots_Dis_0-60](geomet.md#WindSpeed_knots_Dis_0_60) | `WindSpeed_knots_Dis_0_60` | GeoMet | wind | categorical | kt | WSPEED | `class/WindSpeed_knots_Dis_0-60.inc` |
+| [WindSpeed_0-150Knots_Dis](geomet.md#WindSpeed_0_150Knots_Dis) | `WindSpeed_0_150Knots_Dis` | GeoMet | wind | discrete | kt |  | `class/WindSpeed_0-150Knots_Dis.inc` |
+| [WindSpeed_0to100ms](geomet.md#WindSpeed_0to100ms) | `WindSpeed_0to100ms` | GeoMet | wind | linear | m/s |  | `class/WindSpeed_0to100ms.inc` |
+| [WindSpeed_0to100ms_Dis](geomet.md#WindSpeed_0to100ms_Dis) | `WindSpeed_0to100ms_Dis` | GeoMet | wind | discrete | m/s |  | `class/WindSpeed_0to100ms_Dis.inc` |
+| [WindSpeed_0to10ms](geomet.md#WindSpeed_0to10ms) | `WindSpeed_0to10ms` | GeoMet | wind | linear | m/s |  | `class/WindSpeed_0to10ms.inc` |
+| [WindSpeed_0to10ms_Dis](geomet.md#WindSpeed_0to10ms_Dis) | `WindSpeed_0to10ms_Dis` | GeoMet | wind | discrete | m/s |  | `class/WindSpeed_0to10ms_Dis.inc` |
+| [WindSpeed_20to200Knots_Dis](geomet.md#WindSpeed_20to200Knots_Dis) | `WindSpeed_20to200Knots_Dis` | GeoMet | wind | discrete | kts |  | `class/WindSpeed_20to200Knots_Dis.inc` |
+| [WindSpeed_30-210Knots_Dis](geomet.md#WindSpeed_30_210Knots_Dis) | `WindSpeed_30_210Knots_Dis` | GeoMet | wind | discrete | kt |  | `class/WindSpeed_30-210Knots_Dis.inc` |
+| [WindSpeed_knots_0-200](geomet.md#WindSpeed_knots_0_200) | `WindSpeed_knots_0_200` | GeoMet | wind | linear | kt |  | `class/WindSpeed_knots_0-200.inc` |
+| [WindSpeed_knots_0-60](geomet.md#WindSpeed_knots_0_60) | `WindSpeed_knots_0_60` | GeoMet | wind | linear | kt |  | `class/WindSpeed_knots_0-60.inc` |
+| [WindSpeed_knots_Dis_0-200](geomet.md#WindSpeed_knots_Dis_0_200) | `WindSpeed_knots_Dis_0_200` | GeoMet | wind | categorical | kt |  | `class/WindSpeed_knots_Dis_0-200.inc` |
+| [WindSpeed_knots_Dis_0-60](geomet.md#WindSpeed_knots_Dis_0_60) | `WindSpeed_knots_Dis_0_60` | GeoMet | wind | categorical | kt |  | `class/WindSpeed_knots_Dis_0-60.inc` |
 | [BLSN](cmc-wms.md#BLSN) | `BLSN` | CMC WMS | other | discrete |  |  | `spi/BLSN.rgba` |
 | [BlueOrange_skewed](cmc-wms.md#BlueOrange_skewed) | `BlueOrange_skewed` | CMC WMS | other | linear |  |  | `spi/BlueOrange_skewed.rgba` |
 | [CIEL](cmc-wms.md#CIEL) | `CIEL` | CMC WMS | other | discrete |  |  | `spi/CIEL.rgba` |
@@ -898,6 +898,7 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [NINJO_PRECIP](cmc-wms.md#NINJO_PRECIP) | `NINJO_PRECIP` | CMC WMS | other | linear |  |  | `spi/NINJO_PRECIP.rgba` |
 | [NINJO_RADAR](cmc-wms.md#NINJO_RADAR) | `NINJO_RADAR` | CMC WMS | other | discrete |  |  | `spi/NINJO_RADAR.rgba` |
 | [NINJO_VIS](cmc-wms.md#NINJO_VIS) | `NINJO_VIS` | CMC WMS | other | linear |  |  | `spi/NINJO_VIS.rgba` |
+| [NW](cmc-wms.md#NW) | `NW` | CMC WMS | other | discrete |  |  | `spi/NW.rgba` |
 | [OTH_Bias](spi.md#OTH_Bias) | `OTH_Bias` | SPI | other | linear |  |  | `spi/OTH_Bias.rgba` |
 | [OTH_Black2White](spi.md#OTH_Black2White) | `OTH_Black2White` | SPI | other | linear |  |  | `spi/OTH_Black2White.rgba` |
 | [OTH_CaPA06](cmc-wms.md#OTH_CaPA06) | `OTH_CaPA06` | CMC WMS | other | discrete |  |  | `spi/OTH_CaPA06.rgba` |
@@ -970,6 +971,7 @@ Meteorological `family` (temperature, precip, …) is a grouping tag, not a prod
 | [WIND_wge_spi](cmc-wms.md#WIND_wge_spi) | `WIND_wge_spi` | CMC WMS | wind | discrete |  | WSPEED | `spi/WIND_wge_spi.rgba` |
 | [Zero_One_Two_Three](cmc-wms.md#Zero_One_Two_Three) | `Zero_One_Two_Three` | CMC WMS | other | discrete |  |  | `spi/Zero_One_Two_Three.rgba` |
 | [Zero_or_One](cmc-wms.md#Zero_or_One) | `Zero_or_One` | CMC WMS | other | discrete |  |  | `spi/Zero_or_One.rgba` |
+| [anomaly_3cat](cmc-wms.md#anomaly_3cat) | `anomaly_3cat` | CMC WMS | other | discrete |  |  | `spi/anomaly_3cat.rgba` |
 | [dube_amt](cmc-wms.md#dube_amt) | `dube_amt` | CMC WMS | other | linear |  |  | `spi/dube_amt.rgba` |
 | [dube_slr](cmc-wms.md#dube_slr) | `dube_slr` | CMC WMS | other | linear |  |  | `spi/dube_slr.rgba` |
 | [frzgspray](cmc-wms.md#frzgspray) | `frzgspray` | CMC WMS | other | linear |  |  | `spi/frzgspray.rgba` |

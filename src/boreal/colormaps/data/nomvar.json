@@ -2,8 +2,7 @@
   "GZ": {
     "default": "GEOPOTENTIALHEIGHT-LINEAR",
     "styles": [
-      "GEOPOTENTIALHEIGHT-LINEAR",
-      "GEOPOTENTIALHEIGHT"
+      "GEOPOTENTIALHEIGHT-LINEAR"
     ],
     "family": "geopotential",
     "keywords": [
@@ -16,10 +15,7 @@
   "HR": {
     "default": "RelativeHumidity_0to100Pct",
     "styles": [
-      "RelativeHumidity_0to100Pct",
-      "RelativeHumidity_0to100Pct_Dis",
-      "RelativeHumidity_50to90Pct_Dis",
-      "RelativeHumidity_60to95Pct_Dis"
+      "RelativeHumidity_0to100Pct"
     ],
     "family": "humidity",
     "keywords": [
@@ -31,8 +27,7 @@
   "HU": {
     "default": "HUMIDITYSPEC-LINEAR",
     "styles": [
-      "HUMIDITYSPEC-LINEAR",
-      "HUMIDITYSPEC"
+      "HUMIDITYSPEC-LINEAR"
     ],
     "family": "humidity",
     "keywords": [
@@ -47,11 +42,6 @@
     "default": "Pressure_940to1080mb",
     "styles": [
       "Pressure_940to1080mb",
-      "Pressure_940to1080mb_Dis",
-      "PRESSURE4-LINEAR",
-      "PRESSURE4",
-      "PRESSURESEAHIGH",
-      "PRESSURESEALOW",
       "PN"
     ],
     "family": "pressure",
@@ -79,15 +69,7 @@
   "TD": {
     "default": "DEWPOINT",
     "styles": [
-      "DEWPOINT",
-      "DewPoint_20to50C_Dis",
-      "DewPoint_10to26C_Dis",
-      "DewPoint_-10to10C_Dis",
-      "DewPoint_-25to45C_Dis",
-      "DewPoint_-40to15C_Dis",
-      "DewPoint_-40to40C",
-      "DewPoint_-40to40C_Dis",
-      "DewPoint_-50to50C_Dis"
+      "DEWPOINT"
     ],
     "family": "temperature",
     "keywords": [
@@ -101,15 +83,6 @@
     "default": "TEMPERATURE-LINEAR",
     "styles": [
       "TEMPERATURE-LINEAR",
-      "TEMPSUMMER",
-      "TEMPSUMMER-LINEAR",
-      "TEMPWINTER",
-      "TEMPWINTER-LINEAR",
-      "TEMPERATURE",
-      "AirTemp_High_Dis",
-      "Temperature_-25to45C_Dis",
-      "Temperature_-50to50C_Dis",
-      "Temperature_-10to10C_Dis",
       "TT"
     ],
     "family": "temperature",
@@ -163,10 +136,7 @@
   "WDIR": {
     "default": "WDIR6-LINEAR",
     "styles": [
-      "WDIR6-LINEAR",
-      "WDIR3",
-      "WDIR3-LINEAR",
-      "WDIR6"
+      "WDIR6-LINEAR"
     ],
     "family": "wind",
     "keywords": [
@@ -178,18 +148,6 @@
     "default": "WINDSPEEDKNOTS-LINEAR",
     "styles": [
       "WINDSPEEDKNOTS-LINEAR",
-      "WINDSPEEDKNOTS",
-      "WindSpeed_knots_0-60",
-      "WindSpeed_knots_Dis_0-60",
-      "WindSpeed_knots_0-200",
-      "WindSpeed_knots_Dis_0-200",
-      "WindSpeed_0-150Knots_Dis",
-      "WindSpeed_30-210Knots_Dis",
-      "WindSpeed_20to200Knots_Dis",
-      "WindSpeed_0to100ms_Dis",
-      "WindSpeed_0to100ms",
-      "WindSpeed_0to10ms_Dis",
-      "WindSpeed_0to10ms",
       "WIND_uv_spi",
       "WIND_wge_spi"
     ],

@@ -741,6 +741,12 @@
     "upstream": "CMDS/wms/Resources/Colormap/HAL/NINJO_VIS.rgba",
     "also": []
   },
+  "NW.rgba": {
+    "origin": "cmc_wms",
+    "product": "WXELEM",
+    "upstream": "CMDS/wms/Resources/Colormap/WXELEM/NW.rgba",
+    "also": []
+  },
   "OTH_Bias.rgba": {
     "origin": "spi",
     "product": "",
@@ -1208,6 +1214,12 @@
     "also": [
       "NCWEONG"
     ]
+  },
+  "anomaly_3cat.rgba": {
+    "origin": "cmc_wms",
+    "product": "SAISON",
+    "upstream": "CMDS/wms/Resources/Colormap/SAISON/anomaly_3cat.rgba",
+    "also": []
   },
   "dube_amt.rgba": {
     "origin": "cmc_wms",
